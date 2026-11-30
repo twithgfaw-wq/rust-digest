@@ -39,6 +39,7 @@ import cs2_ai as ai
 import cs2_cards as cards
 import cs2_community as comm
 import cs2_formats as fmt
+import cs2_icons as icons
 import cs2_invest as invest
 import cs2_workshop as ws
 import rust_digest_bot as bot
@@ -741,20 +742,8 @@ def price_moves(items):
 
 
 def steam_item(name):
-    """Иконка и цвет редкости предмета — из поиска по маркету Steam."""
-    q = urllib.parse.urlencode({"query": name, "appid": APPID,
-                                "norender": 1, "count": 10})
-    try:
-        data = bot.http_get_json(
-            f"https://steamcommunity.com/market/search/render/?{q}")
-    except Exception:
-        return {}
-    for r in data.get("results") or []:
-        if r.get("hash_name") == name:
-            d = r.get("asset_description") or {}
-            return {"icon": d.get("icon_url") or "",
-                    "color": d.get("name_color") or ""}
-    return {}
+    """Картинка и цвет редкости предмета (каталог, см. cs2_icons)."""
+    return icons.lookup(name)
 
 
 MOVES_SCHEMA = {
@@ -848,7 +837,6 @@ def compose_prices(kt):
                    key=lambda m: m["ch"])[:3]
     for m in ups + downs:
         m.update(steam_item(m["name"]))
-        time.sleep(1)
     res = explain_moves(ups + downs) or {}
     said = res.get("items") or []
     for k, m in enumerate(ups + downs):
@@ -889,7 +877,7 @@ def compose_prices(kt):
 
     def tile(m):
         return {"name": short_name(m["name"]),
-                "icon": cards.STEAM_IMG.format(m["icon"]) if m.get("icon") else "",
+                "icon": m.get("icon") or "",
                 "rarity": m.get("color", ""),
                 "prices": f"было {usd(m['was'])} · стало {usd(m['now'])}",
                 "pct": f"{m['ch'] * 100:+.0f}%", "why": m["why"]}

@@ -25,10 +25,10 @@ import urllib.parse
 
 import cs2_ai as ai
 import cs2_cards as cards
+import cs2_icons as icons
 import cs2_invest as invest
 import rust_digest_bot as bot
 
-API = "https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/{}.json"
 KEY_PRICE = 2.49          # $ — ключ от кейса в Steam
 WEARS = [("Factory New", "FN", 0.0, 0.07), ("Minimal Wear", "MW", 0.07, 0.15),
          ("Field-Tested", "FT", 0.15, 0.38), ("Well-Worn", "WW", 0.38, 0.45),
@@ -39,16 +39,13 @@ TIERS = [("rarity_rare_weapon", "Синий", 0.7992, (75, 105, 255)),
          ("rarity_legendary_weapon", "Розовый", 0.0320, (211, 44, 230)),
          ("rarity_ancient_weapon", "Красный", 0.0064, (235, 75, 75)),
          ("rare", "Нож или перчатки", 0.0026, (228, 174, 57))]
-_api = {}
 
 
 # ---------- данные ----------
 
 def api(name):
     """crates / skins из ByMykel/CSGO-API (один раз за запуск)."""
-    if name not in _api:
-        _api[name] = bot.http_get_json(API.format(name), timeout=60)
-    return _api[name]
+    return icons.raw(name)
 
 
 def skins_by_name():
