@@ -24,6 +24,7 @@ from datetime import datetime, timedelta, timezone
 
 import cs2_ai as ai
 import cs2_cards as cards
+import cs2_icons as icons
 import rust_digest_bot as bot
 
 CSFLOAT = "https://csfloat.com/api/v1/history/{}/graph"
@@ -51,19 +52,8 @@ def history(name):
 
 
 def steam_icon(name):
-    q = urllib.parse.urlencode({"query": name, "appid": 730, "norender": 1,
-                                "count": 10})
-    try:
-        data = bot.http_get_json(
-            f"https://steamcommunity.com/market/search/render/?{q}")
-    except Exception:
-        return ""
-    for r in data.get("results") or []:
-        if r.get("hash_name") == name:
-            icon = (r.get("asset_description") or {}).get("icon_url")
-            if icon:
-                return cards.STEAM_IMG.format(icon)
-    return ""
+    """Ссылка на картинку предмета или пустая строка."""
+    return icons.lookup(name).get("icon", "")
 
 
 def universe(skinport):
@@ -404,7 +394,6 @@ def compose(skinport, kyiv_now, recent=()):
         m["verdict"] = verdict(m)
         m["scenarios"] = scenarios(m)
         m["icon"] = steam_icon(m["name"])
-        time.sleep(1)
     context = market_context(items)
     print("Рынок:", context)
     for m in top:
