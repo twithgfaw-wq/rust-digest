@@ -2685,10 +2685,6 @@
   ],
   "online_log": [
     [
-      1795361960,
-      107691
-    ],
-    [
       1795363338,
       107875
     ],
@@ -4231,6 +4227,10 @@
     [
       1796053142,
       82525
+    ],
+    [
+      1796054525,
+      81887
     ]
   ],
   "online_peaks": {
@@ -5080,8 +5080,8 @@
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3844976890",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3843970189"
   ],
-  "rust_quiz_n": 23,
-  "rust_quiz_day": "2026-11-28",
+  "rust_quiz_n": 24,
+  "rust_quiz_day": "2026-11-30",
   "last_lb_week": "2026-48",
   "wipe_eve": "2026-11-04",
   "wipe_day": "2026-11-05",
