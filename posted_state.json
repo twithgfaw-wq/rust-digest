@@ -2695,10 +2695,6 @@
   ],
   "online_log": [
     [
-      1795451977,
-      89735
-    ],
-    [
       1795453339,
       90733
     ],
@@ -4221,6 +4217,10 @@
     [
       1796143158,
       81730
+    ],
+    [
+      1796144534,
+      83570
     ]
   ],
   "online_peaks": {
@@ -4280,7 +4280,7 @@
     "2026-11-28": 111362,
     "2026-11-29": 100871,
     "2026-11-30": 87800,
-    "2026-12-01": 81730
+    "2026-12-01": 83570
   },
   "x_last_id": "2125605504168665446",
   "market_snaps": {
@@ -4901,9 +4901,11 @@
     "Super Star MP5",
     "Pirate Small Backpack",
     "Cold Hunter Triangle Ladder Hatch",
-    "Young Dragon Metal Double Door"
+    "Young Dragon Metal Double Door",
+    "Cultist Deer Torch",
+    "Wolf King Garage Door"
   ],
-  "rduel_week": "2026-48",
+  "rduel_week": "2026-49",
   "rust_index": {
     "2026-11-02": 25,
     "2026-11-03": 26,
@@ -5028,5 +5030,22 @@
   "last_lb_week": "2026-48",
   "wipe_eve": "2026-11-04",
   "wipe_day": "2026-11-05",
-  "online_record_ts": 1794070932
+  "online_record_ts": 1794070932,
+  "rduel": {
+    "date": "01.12",
+    "ts": 1796144577,
+    "poll_id": 1121,
+    "items": [
+      {
+        "name": "Cultist Deer Torch",
+        "price": 150,
+        "icon": "https://steamcommunity-a.akamaihd.net/economy/image/6TMcQ7eX6E0EZl2byXi7vaVKyDk_zQLX05x6eLCFM9neAckxGDf7qU2e2gu64OnAeQ7835Je5mPGfCk4nReh8DEiv5dYP6A7pbM1Rvu71o57MVg"
+      },
+      {
+        "name": "Wolf King Garage Door",
+        "price": 134.5,
+        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/70711_small.png?1885458950"
+      }
+    ]
+  }
 }
