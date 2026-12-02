@@ -2705,10 +2705,6 @@
   ],
   "online_log": [
     [
-      1795538317,
-      84528
-    ],
-    [
       1795539702,
       85775
     ],
@@ -4219,6 +4215,10 @@
     [
       1796227341,
       72369
+    ],
+    [
+      1796229555,
+      73981
     ]
   ],
   "online_peaks": {
@@ -4279,7 +4279,7 @@
     "2026-11-29": 100871,
     "2026-11-30": 87800,
     "2026-12-01": 83570,
-    "2026-12-02": 72369
+    "2026-12-02": 73981
   },
   "x_last_id": "2125605504168665446",
   "market_snaps": {
@@ -4976,8 +4976,8 @@
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3847915862",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3847992078"
   ],
-  "rust_quiz_n": 24,
-  "rust_quiz_day": "2026-11-30",
+  "rust_quiz_n": 25,
+  "rust_quiz_day": "2026-12-02",
   "last_lb_week": "2026-48",
   "wipe_eve": "2026-12-02",
   "wipe_day": "2026-11-05",
