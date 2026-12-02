@@ -1899,7 +1899,7 @@
     }
   ],
   "queue": [],
-  "font_day": "2026-12-01",
+  "font_day": "2026-12-02",
   "fonts_posted": [
     "Nunito Sans",
     "Caveat",
@@ -1953,7 +1953,8 @@
     "Jura",
     "Old Standard TT",
     "Synonym",
-    "Geologica"
+    "Geologica",
+    "TikTok Sans"
   ],
   "quiz_day": "2026-12-01",
   "quiz_fonts": [
