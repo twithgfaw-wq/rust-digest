@@ -1,6 +1,6 @@
 {
  "rust_news_Pro": {
-  "updated": "2026-12-01T09:36:39.182362+00:00",
+  "updated": "2026-12-02T16:27:05.393832+00:00",
   "posts": [
    {
     "id": 1,
@@ -7770,7 +7770,7 @@
    {
     "id": 1024,
     "date": "2026-11-24T14:01:44+00:00",
-    "views": 27,
+    "views": 28,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8166,7 +8166,7 @@
    {
     "id": 1070,
     "date": "2026-11-29T07:01:48+00:00",
-    "views": 12,
+    "views": 13,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8232,7 +8232,7 @@
    {
     "id": 1080,
     "date": "2026-11-29T16:38:44+00:00",
-    "views": 10,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8243,7 +8243,7 @@
    {
     "id": 1081,
     "date": "2026-11-29T18:01:43+00:00",
-    "views": 10,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -8254,7 +8254,7 @@
    {
     "id": 1082,
     "date": "2026-11-29T21:39:16+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8265,7 +8265,7 @@
    {
     "id": 1083,
     "date": "2026-11-30T07:02:09+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8276,7 +8276,7 @@
    {
     "id": 1084,
     "date": "2026-11-30T07:02:30+00:00",
-    "views": 9,
+    "views": 10,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8353,7 +8353,7 @@
    {
     "id": 1098,
     "date": "2026-11-30T16:03:08+00:00",
-    "views": 10,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -8364,7 +8364,7 @@
    {
     "id": 1099,
     "date": "2026-11-30T18:02:06+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -8375,7 +8375,7 @@
    {
     "id": 1100,
     "date": "2026-11-30T19:02:17+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8386,7 +8386,7 @@
    {
     "id": 1105,
     "date": "2026-12-01T07:02:02+00:00",
-    "views": 8,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8397,7 +8397,7 @@
    {
     "id": 1106,
     "date": "2026-12-01T07:02:18+00:00",
-    "views": 8,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8408,7 +8408,7 @@
    {
     "id": 1107,
     "date": "2026-12-01T08:02:28+00:00",
-    "views": 7,
+    "views": 9,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8419,18 +8419,227 @@
    {
     "id": 1108,
     "date": "2026-12-01T09:02:07+00:00",
-    "views": 5,
+    "views": 10,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
     "voters": null,
     "rubric": "🎨 Мастерская",
     "head": "⚡️ ЛУЧШЕЕ ИЗ ВОРКШОПА: подборка свежих работ"
+   },
+   {
+    "id": 1111,
+    "date": "2026-12-01T11:02:16+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "🎞 Новый ролик на канале Hedge"
+   },
+   {
+    "id": 1112,
+    "date": "2026-12-01T11:02:31+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "📈 РЫНОК СКИНОВ RUST: кто дорожает, кто дешевеет"
+   },
+   {
+    "id": 1113,
+    "date": "2026-12-01T12:02:18+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🏆 Конкурс",
+    "head": "🥇 КОНКУРС: угадай скин, который примут в игру"
+   },
+   {
+    "id": 1114,
+    "date": "2026-12-01T14:02:27+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "😍 ЛУЧШЕЕ ИЗ ВОРКШОПА — новинки, которые цепляют"
+   },
+   {
+    "id": 1119,
+    "date": "2026-12-01T15:02:24+00:00",
+    "views": 9,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "👑 Кто правит воркшопом на этой неделе"
+   },
+   {
+    "id": 1120,
+    "date": "2026-12-01T17:02:56+00:00",
+    "views": 9,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🗳 Угадай цену",
+    "head": "🗳 УГАДАЙ ЦЕНУ"
+   },
+   {
+    "id": 1121,
+    "date": "2026-12-01T17:02:57+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "poll",
+    "voters": null,
+    "rubric": "🗳 Опрос",
+    "head": "Какой скин подорожает сильнее за неделю?"
+   },
+   {
+    "id": 1122,
+    "date": "2026-12-01T18:02:21+00:00",
+    "views": 10,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "⚡️ Rust сегодня: сколько игроков в сети"
+   },
+   {
+    "id": 1123,
+    "date": "2026-12-01T19:02:26+00:00",
+    "views": 10,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "💥 ЛУЧШЕЕ ИЗ ВОРКШОПА: три автора — три стиля"
+   },
+   {
+    "id": 1127,
+    "date": "2026-12-02T07:02:18+00:00",
+    "views": 9,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "🍿 Запасайтесь попкорном: свежий ролик от Hedge"
+   },
+   {
+    "id": 1128,
+    "date": "2026-12-02T07:02:31+00:00",
+    "views": 9,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🏆 Конкурс",
+    "head": "🏆 КОНКУРС: какой из этих скинов окажется в игре?"
+   },
+   {
+    "id": 1129,
+    "date": "2026-12-02T08:02:34+00:00",
+    "views": 9,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА RUST: 22 — ХОЛОДНО"
+   },
+   {
+    "id": 1130,
+    "date": "2026-12-02T09:02:21+00:00",
+    "views": 9,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🤩 ЛУЧШЕЕ ИЗ ВОРКШОПА — тройка новинок"
+   },
+   {
+    "id": 1134,
+    "date": "2026-12-02T11:02:23+00:00",
+    "views": 7,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "💸 Для инвесторов в скины: сводка цен"
+   },
+   {
+    "id": 1135,
+    "date": "2026-12-02T11:08:53+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "⚡️ Только вышло: свежее видео от Hedge"
+   },
+   {
+    "id": 1136,
+    "date": "2026-12-02T12:39:22+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🏆 Конкурс",
+    "head": "🔮 КОНКУРС — включаем интуицию: что примут Facepunch?"
+   },
+   {
+    "id": 1137,
+    "date": "2026-12-02T14:02:19+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🖌 ЛУЧШЕЕ ИЗ ВОРКШОПА: сразу три автора"
+   },
+   {
+    "id": 1140,
+    "date": "2026-12-02T16:05:25+00:00",
+    "views": 1,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#вайп",
+    "head": "🗓 ЗАВТРА ГЛОБАЛЬНЫЙ ВАЙП"
+   },
+   {
+    "id": 1141,
+    "date": "2026-12-02T16:05:25+00:00",
+    "views": 1,
+    "reactions": {},
+    "react_total": 0,
+    "media": "poll",
+    "voters": null,
+    "rubric": "🗳 Опрос",
+    "head": "Когда зайдёшь на вайп?"
    }
   ]
  },
  "cs2_me": {
-  "updated": "2026-12-01T09:37:44.378558+00:00",
+  "updated": "2026-12-02T16:28:22.793686+00:00",
   "posts": [
    {
     "id": 1,
@@ -14810,7 +15019,7 @@
    {
     "id": 1165,
     "date": "2026-11-25T10:01:32+00:00",
-    "views": 13,
+    "views": 14,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -15217,7 +15426,7 @@
    {
     "id": 1254,
     "date": "2026-11-29T16:02:30+00:00",
-    "views": 6,
+    "views": 7,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -15327,13 +15536,145 @@
    {
     "id": 1283,
     "date": "2026-12-01T09:01:56+00:00",
-    "views": 5,
+    "views": 6,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
     "voters": null,
     "rubric": "🎨 Скин дня",
     "head": "✨ СКИН ДНЯ"
+   },
+   {
+    "id": 1284,
+    "date": "2026-12-01T10:02:02+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1288,
+    "date": "2026-12-01T14:02:16+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "💹 МАРКЕТ CS2 · ЗА НЕДЕЛЮ"
+   },
+   {
+    "id": 1289,
+    "date": "2026-12-01T14:02:22+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1293,
+    "date": "2026-12-01T16:03:00+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "💼 Инвест",
+    "head": "💼 ИНВЕСТИЦИИ CS2 · ТОП-5 ДНЯ"
+   },
+   {
+    "id": 1299,
+    "date": "2026-12-01T16:03:07+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "без рубрики",
+    "head": ""
+   },
+   {
+    "id": 1300,
+    "date": "2026-12-01T18:02:05+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "📊 ОНЛАЙН CS2 ПРЯМО СЕЙЧАС"
+   },
+   {
+    "id": 1301,
+    "date": "2026-12-01T18:02:17+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1305,
+    "date": "2026-12-02T08:05:13+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА CS2: 9 — МОРОЗ"
+   },
+   {
+    "id": 1306,
+    "date": "2026-12-02T09:02:11+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Скин дня",
+    "head": "✨ СКИН ДНЯ"
+   },
+   {
+    "id": 1307,
+    "date": "2026-12-02T10:02:16+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1311,
+    "date": "2026-12-02T14:02:11+00:00",
+    "views": 2,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "💹 МАРКЕТ CS2 · ЗА НЕДЕЛЮ"
+   },
+   {
+    "id": 1312,
+    "date": "2026-12-02T16:03:07+00:00",
+    "views": 1,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "💼 Инвест",
+    "head": "💼 ИНВЕСТИЦИИ CS2 · ТОП-5 ДНЯ"
    }
   ]
  }
