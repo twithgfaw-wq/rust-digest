@@ -1084,7 +1084,8 @@
           "store": 199,
           "icon": "https://files.facepunch.com/rust/icons/inventory/rust/71507_small.png?591571793"
         }
-      ]
+      ],
+      "tries": 1
     },
     "2026-11-19-1636": {
       "start": "2026-11-19T16:36:29.076Z",
