@@ -1,6 +1,6 @@
 {
  "rust_news_Pro": {
-  "updated": "2026-12-03T20:45:07.997229+00:00",
+  "updated": "2026-12-04T10:26:28.307162+00:00",
   "posts": [
    {
     "id": 1,
@@ -8683,7 +8683,7 @@
    {
     "id": 1148,
     "date": "2026-12-03T08:02:04+00:00",
-    "views": 12,
+    "views": 13,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8694,7 +8694,7 @@
    {
     "id": 1149,
     "date": "2026-12-03T08:02:10+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8705,7 +8705,7 @@
    {
     "id": 1150,
     "date": "2026-12-03T09:02:03+00:00",
-    "views": 12,
+    "views": 13,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8738,7 +8738,7 @@
    {
     "id": 1156,
     "date": "2026-12-03T14:01:52+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8749,7 +8749,7 @@
    {
     "id": 1160,
     "date": "2026-12-03T18:01:45+00:00",
-    "views": 6,
+    "views": 8,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -8760,7 +8760,7 @@
    {
     "id": 1161,
     "date": "2026-12-03T18:53:57+00:00",
-    "views": 9,
+    "views": 10,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -8771,7 +8771,7 @@
    {
     "id": 1162,
     "date": "2026-12-03T19:01:57+00:00",
-    "views": 8,
+    "views": 10,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -8782,18 +8782,51 @@
    {
     "id": 1167,
     "date": "2026-12-03T19:08:44+00:00",
-    "views": 6,
+    "views": 9,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
     "voters": null,
     "rubric": "🛒 Магазин",
     "head": "🛒 МАГАЗИН НЕДЕЛИ: что завезли и почём"
+   },
+   {
+    "id": 1168,
+    "date": "2026-12-04T07:01:54+00:00",
+    "views": 7,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "🎬 Время для просмотра: новинка от Hedge"
+   },
+   {
+    "id": 1169,
+    "date": "2026-12-04T08:02:07+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА RUST: 20 — ХОЛОДНО"
+   },
+   {
+    "id": 1170,
+    "date": "2026-12-04T09:01:48+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "⚡️ ЛУЧШЕЕ ИЗ ВОРКШОПА — свежий улов из мастерской"
    }
   ]
  },
  "cs2_me": {
-  "updated": "2026-12-03T20:46:15.093629+00:00",
+  "updated": "2026-12-04T10:27:36.085327+00:00",
   "posts": [
    {
     "id": 1,
@@ -15888,7 +15921,7 @@
    {
     "id": 1321,
     "date": "2026-12-03T14:01:38+00:00",
-    "views": 4,
+    "views": 5,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -15899,7 +15932,7 @@
    {
     "id": 1322,
     "date": "2026-12-03T14:01:46+00:00",
-    "views": 5,
+    "views": 6,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -15910,7 +15943,7 @@
    {
     "id": 1326,
     "date": "2026-12-03T16:02:35+00:00",
-    "views": 3,
+    "views": 5,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -15921,7 +15954,7 @@
    {
     "id": 1332,
     "date": "2026-12-03T17:01:39+00:00",
-    "views": 3,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -15932,7 +15965,7 @@
    {
     "id": 1333,
     "date": "2026-12-03T17:01:42+00:00",
-    "views": 3,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -15943,7 +15976,7 @@
    {
     "id": 1334,
     "date": "2026-12-03T17:01:43+00:00",
-    "views": 3,
+    "views": 5,
     "reactions": {},
     "react_total": 0,
     "media": "poll",
@@ -15954,7 +15987,7 @@
    {
     "id": 1335,
     "date": "2026-12-03T18:01:32+00:00",
-    "views": 3,
+    "views": 5,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -15965,7 +15998,40 @@
    {
     "id": 1336,
     "date": "2026-12-03T18:01:42+00:00",
-    "views": 3,
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1340,
+    "date": "2026-12-04T08:05:02+00:00",
+    "views": 2,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА CS2: 9 — МОРОЗ"
+   },
+   {
+    "id": 1341,
+    "date": "2026-12-04T09:01:47+00:00",
+    "views": 2,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Скин дня",
+    "head": "✨ СКИН ДНЯ"
+   },
+   {
+    "id": 1342,
+    "date": "2026-12-04T10:01:51+00:00",
+    "views": 2,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
