@@ -26,10 +26,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1795708887,
-      1017418
-    ],
-    [
       1795711105,
       980688
     ],
@@ -1484,6 +1480,10 @@
     [
       1796398713,
       1168309
+    ],
+    [
+      1796400092,
+      1141317
     ]
   ],
   "online_peaks": {
@@ -1547,9 +1547,6 @@
     "2026-12-04": 1225111
   },
   "recent_phrases": [
-    "🔥 {tag} — CS2 без воды",
-    "💣 Твой канал про CS2 — {tag}",
-    "📌 Сохрани себе {tag}",
     "👉 Подписывайся на {tag}",
     "👀 Следи за CS2 вместе с {tag}",
     "📢 Подписывайся: {tag}",
@@ -2046,7 +2043,10 @@
     "📢 Подписывайся: {tag}",
     "👀 Следи за CS2 вместе с {tag}",
     "🔥 {tag} — CS2 без воды",
-    "📌 Сохрани себе {tag}"
+    "📌 Сохрани себе {tag}",
+    "💣 Твой канал про CS2 — {tag}",
+    "📡 Не пропусти важное: {tag}",
+    "🔔 Больше CS2 — в {tag}"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3684,15 +3684,8 @@
     "3850359827"
   ],
   "price_day": "2026-12-04",
-  "invest_day": "2026-12-03",
+  "invest_day": "2026-12-04",
   "invest_days": {
-    "2026-11-27": [
-      "Krakow 2017 Challengers Autograph Capsule",
-      "eSports 2013 Winter Case",
-      "Stockholm 2021 Contenders Sticker Capsule",
-      "Huntsman Weapon Case",
-      "Shanghai 2024 Dust II Souvenir Package"
-    ],
     "2026-11-28": [
       "Krakow 2017 Legends Autograph Capsule",
       "Winter Offensive Weapon Case",
@@ -3734,6 +3727,13 @@
       "eSports 2013 Winter Case",
       "Huntsman Weapon Case",
       "Stockholm 2021 Dust II Souvenir Package"
+    ],
+    "2026-12-04": [
+      "Winter Offensive Weapon Case",
+      "CS:GO Weapon Case",
+      "Krakow 2017 Legends Autograph Capsule",
+      "Paris 2023 Overpass Souvenir Package",
+      "Paris 2023 Anubis Souvenir Package"
     ]
   },
   "sod_seen": [
@@ -4170,36 +4170,6 @@
   "online_daily": "2026-12-03",
   "hltv_digest_day": "2026-11-06",
   "invest_log": [
-    {
-      "name": "Winter Offensive Weapon Case",
-      "verdict": "watch",
-      "price": 8.38,
-      "date": "2026-11-04"
-    },
-    {
-      "name": "CS:GO Weapon Case",
-      "verdict": "watch",
-      "price": 95.5,
-      "date": "2026-11-04"
-    },
-    {
-      "name": "Anubis Collection Package",
-      "verdict": "watch",
-      "price": 1.59,
-      "date": "2026-11-04"
-    },
-    {
-      "name": "Paris 2023 Vertigo Souvenir Package",
-      "verdict": "watch",
-      "price": 2.11,
-      "date": "2026-11-04"
-    },
-    {
-      "name": "Operation Phoenix Weapon Case",
-      "verdict": "watch",
-      "price": 3.01,
-      "date": "2026-11-04"
-    },
     {
       "name": "Operation Bravo Case",
       "verdict": "watch",
@@ -5069,10 +5039,40 @@
       "verdict": "watch",
       "price": 2.82,
       "date": "2026-12-03"
+    },
+    {
+      "name": "Winter Offensive Weapon Case",
+      "verdict": "watch",
+      "price": 7.18,
+      "date": "2026-12-04"
+    },
+    {
+      "name": "CS:GO Weapon Case",
+      "verdict": "avoid",
+      "price": 70.67,
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Krakow 2017 Legends Autograph Capsule",
+      "verdict": "watch",
+      "price": 14.69,
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Paris 2023 Overpass Souvenir Package",
+      "verdict": "watch",
+      "price": 1.62,
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Paris 2023 Anubis Souvenir Package",
+      "verdict": "watch",
+      "price": 1.52,
+      "date": "2026-12-04"
     }
   ],
-  "cs2_quiz_n": 24,
-  "cs2_quiz_day": "2026-12-01",
+  "cs2_quiz_n": 25,
+  "cs2_quiz_day": "2026-12-04",
   "cs2_index_steam": {
     "2026-10-23": 11,
     "2026-10-24": 12,
