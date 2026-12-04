@@ -2020,9 +2020,6 @@
     "ws_3849049921"
   ],
   "recent_phrases": [
-    "Жми на номер фаворита и подтверждай 👇 Лучших отметим в итогах 🏆",
-    "🎲 КОНКУРС — пять новых скинов, а в игру попадёт не каждый",
-    "Пять работ, пять авторов, один фаворит",
     "👉 Подписывайся на {tag}",
     "Достоин магазина? Ставь 🔥",
     "Подборка мастерской: {k} {works}",
@@ -2519,7 +2516,10 @@
     "💥",
     ": ",
     "новинки, которые цепляют",
-    "🛡 Твой канал про Rust — {tag}"
+    "🛡 Твой канал про Rust — {tag}",
+    "Кто, по-вашему, попадёт в игру? 🤔",
+    "🎨 Самые сильные скины недели по оценке Steam",
+    "⚡️ Всё самое свежее по Rust — {tag}"
   ],
   "store_seen": [
     "10198",
@@ -2729,10 +2729,6 @@
     "71805"
   ],
   "online_log": [
-    [
-      1795705295,
-      82413
-    ],
     [
       1795707517,
       85475
@@ -4296,6 +4292,10 @@
     [
       1796395129,
       120570
+    ],
+    [
+      1796396504,
+      124909
     ]
   ],
   "online_peaks": {
@@ -4358,7 +4358,7 @@
     "2026-12-01": 83570,
     "2026-12-02": 75242,
     "2026-12-03": 130038,
-    "2026-12-04": 120570
+    "2026-12-04": 124909
   },
   "x_last_id": "2125605504168665446",
   "market_snaps": {
@@ -4782,11 +4782,11 @@
       "71b89ec3-1d8d-4bb1-a9c4-56bf21411f43": 200
     }
   },
-  "top_ts": 1796137344,
+  "top_ts": 1796396509,
   "top_last": [
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3847917559",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3847915862",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3847992078"
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3849049180",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3849049921",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3849636489"
   ],
   "elite_last_ts": 1796392899,
   "elite_slot": "2026-12-04-16",
@@ -4940,9 +4940,6 @@
   ],
   "top_shown": [
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3831942047",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3831542083",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3831520415",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3831942047",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3831520415",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3831542083",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3836647535",
@@ -4968,7 +4965,10 @@
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3843970189",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3847917559",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3847915862",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3847992078"
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3847992078",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3849049180",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3849049921",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3849636489"
   ],
   "rust_quiz_n": 25,
   "rust_quiz_day": "2026-12-02",
