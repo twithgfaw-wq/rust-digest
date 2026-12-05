@@ -26,10 +26,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1795795317,
-      1133148
-    ],
-    [
       1795797538,
       1095324
     ],
@@ -1480,6 +1476,10 @@
     [
       1796485142,
       1246096
+    ],
+    [
+      1796486523,
+      1191303
     ]
   ],
   "online_peaks": {
@@ -1544,9 +1544,6 @@
     "2026-12-05": 1257238
   },
   "recent_phrases": [
-    "👉 Подписывайся на {tag}",
-    "👀 Следи за CS2 вместе с {tag}",
-    "🎯 Свежий CS2 каждый день — {tag}",
     "🔔 Больше CS2 — в {tag}",
     "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
     "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
@@ -2043,7 +2040,10 @@
     "👀 Следи за CS2 вместе с {tag}",
     "🎯 Свежий CS2 каждый день — {tag}",
     "📌 Сохрани себе {tag}",
-    "💣 Твой канал про CS2 — {tag}"
+    "💣 Твой канал про CS2 — {tag}",
+    "🔥 {tag} — CS2 без воды",
+    "📡 Не пропусти важное: {tag}",
+    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3684,15 +3684,8 @@
     "3850804667"
   ],
   "price_day": "2026-12-05",
-  "invest_day": "2026-12-04",
+  "invest_day": "2026-12-05",
   "invest_days": {
-    "2026-11-28": [
-      "Krakow 2017 Legends Autograph Capsule",
-      "Winter Offensive Weapon Case",
-      "Paris 2023 Ancient Souvenir Package",
-      "CS:GO Weapon Case",
-      "eSports 2014 Summer Case"
-    ],
     "2026-11-29": [
       "Stockholm 2021 Challengers Sticker Capsule",
       "Operation Bravo Case",
@@ -3734,6 +3727,13 @@
       "Krakow 2017 Legends Autograph Capsule",
       "Paris 2023 Overpass Souvenir Package",
       "Paris 2023 Anubis Souvenir Package"
+    ],
+    "2026-12-05": [
+      "Stockholm 2021 Challengers Sticker Capsule",
+      "Operation Bravo Case",
+      "Rio 2022 Dust II Souvenir Package",
+      "Anubis Collection Package",
+      "Paris 2023 Mirage Souvenir Package"
     ]
   },
   "sod_seen": [
@@ -4172,36 +4172,6 @@
   "online_daily": "2026-12-04",
   "hltv_digest_day": "2026-11-06",
   "invest_log": [
-    {
-      "name": "Operation Bravo Case",
-      "verdict": "watch",
-      "price": 49.99,
-      "date": "2026-11-05"
-    },
-    {
-      "name": "Rio 2022 Dust II Souvenir Package",
-      "verdict": "buy",
-      "price": 2.59,
-      "date": "2026-11-05"
-    },
-    {
-      "name": "Paris 2023 Mirage Souvenir Package",
-      "verdict": "buy",
-      "price": 2.39,
-      "date": "2026-11-05"
-    },
-    {
-      "name": "Shadow Case",
-      "verdict": "watch",
-      "price": 1.33,
-      "date": "2026-11-05"
-    },
-    {
-      "name": "Stockholm 2021 Challengers Sticker Capsule",
-      "verdict": "watch",
-      "price": 1.38,
-      "date": "2026-11-05"
-    },
     {
       "name": "Paris 2023 Anubis Souvenir Package",
       "verdict": "buy",
@@ -5071,6 +5041,36 @@
       "verdict": "watch",
       "price": 1.52,
       "date": "2026-12-04"
+    },
+    {
+      "name": "Stockholm 2021 Challengers Sticker Capsule",
+      "verdict": "watch",
+      "price": 1.27,
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Operation Bravo Case",
+      "verdict": "watch",
+      "price": 43.51,
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Rio 2022 Dust II Souvenir Package",
+      "verdict": "watch",
+      "price": 2.32,
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Anubis Collection Package",
+      "verdict": "watch",
+      "price": 1.37,
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Paris 2023 Mirage Souvenir Package",
+      "verdict": "watch",
+      "price": 2.03,
+      "date": "2026-12-05"
     }
   ],
   "cs2_quiz_n": 25,
