@@ -2750,14 +2750,6 @@
   ],
   "online_log": [
     [
-      1796056743,
-      86154
-    ],
-    [
-      1796058123,
-      87186
-    ],
-    [
       1796060354,
       87800
     ],
@@ -4292,6 +4284,10 @@
     [
       1796747941,
       105229
+    ],
+    [
+      1796749328,
+      106648
     ]
   ],
   "online_peaks": {
@@ -4358,7 +4354,7 @@
     "2026-12-05": 138479,
     "2026-12-06": 130677,
     "2026-12-07": 116048,
-    "2026-12-08": 105229
+    "2026-12-08": 106648
   },
   "x_last_id": "2125605504168665446",
   "market_snaps": {
@@ -4796,9 +4792,11 @@
     "Cold Hunter Triangle Ladder Hatch",
     "Young Dragon Metal Double Door",
     "Cultist Deer Torch",
-    "Wolf King Garage Door"
+    "Wolf King Garage Door",
+    "Infected SAP",
+    "Tempered Waterpipe Shotgun"
   ],
-  "rduel_week": "2026-49",
+  "rduel_week": "2026-50",
   "rust_index": {
     "2026-11-09": 52,
     "2026-11-10": 57,
@@ -4925,19 +4923,19 @@
   "wipe_day": "2026-12-03",
   "online_record_ts": 1794070932,
   "rduel": {
-    "date": "01.12",
-    "ts": 1796144577,
-    "poll_id": 1121,
+    "date": "08.12",
+    "ts": 1796749389,
+    "poll_id": 1246,
     "items": [
       {
-        "name": "Cultist Deer Torch",
-        "price": 150,
-        "icon": "https://steamcommunity-a.akamaihd.net/economy/image/6TMcQ7eX6E0EZl2byXi7vaVKyDk_zQLX05x6eLCFM9neAckxGDf7qU2e2gu64OnAeQ7835Je5mPGfCk4nReh8DEiv5dYP6A7pbM1Rvu71o57MVg"
+        "name": "Infected SAP",
+        "price": 173,
+        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/71319_small.png?1811636581"
       },
       {
-        "name": "Wolf King Garage Door",
-        "price": 134.5,
-        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/70711_small.png?1885458950"
+        "name": "Tempered Waterpipe Shotgun",
+        "price": 158,
+        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/70604_small.png?2198415719"
       }
     ]
   }
