@@ -19,16 +19,13 @@
     "687522235410285289",
     "687522235410286588",
     "1849827110426557",
-    "694278269818635489"
+    "694278269818635489",
+    "1851095567592272"
   ],
   "news_init": 1791422172,
   "x_uid": "353780675",
   "x_last_id": "2122837761174761567",
   "online_log": [
-    [
-      1796058111,
-      949200
-    ],
     [
       1796060337,
       964519
@@ -1484,6 +1481,10 @@
     [
       1796749309,
       952796
+    ],
+    [
+      1796750575,
+      953463
     ]
   ],
   "online_peaks": {
@@ -1551,12 +1552,6 @@
     "2026-12-08": 1139340
   },
   "recent_phrases": [
-    "💣 Твой канал про CS2 — {tag}",
-    "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
-    "📌 Сохрани себе {tag}",
-    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
-    "⚡️ Всё самое свежее по CS2 — {tag}",
-    "📢 Подписывайся: {tag}",
     "👉 Подписывайся на {tag}",
     "🔔 Больше CS2 — в {tag}",
     "📡 Не пропусти важное: {tag}",
@@ -2050,9 +2045,20 @@
     "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
     "👀 Следи за CS2 вместе с {tag}",
     "💣 Твой канал про CS2 — {tag}",
-    "👉 Подписывайся на {tag}"
+    "👉 Подписывайся на {tag}",
+    "Берём на заметку 📌",
+    "📢 Подписывайся: {tag}",
+    "⚡️ Большая новость для CS2",
+    "📡 Не пропусти важное: {tag}",
+    "🔥 {tag} — CS2 без воды",
+    "🎯 Свежий CS2 каждый день — {tag}"
   ],
-  "news_recent": [],
+  "news_recent": [
+    {
+      "t": 1796750575,
+      "text": "⚡️ Большая новость для CS2\n\nPlayoffs at the PGL Singapore Major\n\nThe Playoffs of the PGL Major Singapore 2026 are upon us, and eight teams have advanced to Singapore Indoor Stadium to compete for a Major Championship.\n\nIn Stage III, FURIA and FUT advanced with perfect records, finishing 3-0. G2 Esports, Vitality, and The One advanced at 3-1, and Ninjas in Pyjamas, Natus Vincere, and Team Spirit were the last three teams in with 3-2 records.\n\nStage III standings set up the following Quarterfinals matchups, which take place on December 10th and 11th:\n\nG2 Esports vs. Ninjas in Pyjamas (December 10th, 17:00 SGT)\n\n📖 Читать полностью\n\nБерём на заметку 📌\n\n📢 Подписывайся: @cs2_me\n#cs2 #кс2 #counters"
+    }
+  ],
   "comm_ids": {
     "gabefollower": {
       "id": "823560392576270336",
@@ -4137,7 +4143,8 @@
     1794958720,
     1794958807,
     1795049879,
-    1795474927
+    1795474927,
+    1796750502
   ],
   "cs2_index": {
     "2026-10-08": 39,
