@@ -27,10 +27,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1796144520,
-      982611
-    ],
-    [
       1796146746,
       990663
     ],
@@ -1525,6 +1521,10 @@
     [
       1796835707,
       1075079
+    ],
+    [
+      1796837929,
+      1089029
     ]
   ],
   "online_peaks": {
@@ -1593,9 +1593,6 @@
     "2026-12-09": 1244308
   },
   "recent_phrases": [
-    "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
-    "💣 Твой канал про CS2 — {tag}",
-    "📡 Не пропусти важное: {tag}",
     "📢 Подписывайся: {tag}",
     "📌 Сохрани себе {tag}",
     "🔥 {tag} — CS2 без воды",
@@ -2092,14 +2089,12 @@
     "Prisma 2 Case: в плюс выходит примерно одно открытие из 15.",
     "📢 Подписывайся: {tag}",
     "🔔 Больше CS2 — в {tag}",
-    "👀 Следи за CS2 вместе с {tag}"
+    "👀 Следи за CS2 вместе с {tag}",
+    "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
+    "💣 Твой канал про CS2 — {tag}",
+    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro"
   ],
-  "news_recent": [
-    {
-      "t": 1796750575,
-      "text": "⚡️ Большая новость для CS2\n\nPlayoffs at the PGL Singapore Major\n\nThe Playoffs of the PGL Major Singapore 2026 are upon us, and eight teams have advanced to Singapore Indoor Stadium to compete for a Major Championship.\n\nIn Stage III, FURIA and FUT advanced with perfect records, finishing 3-0. G2 Esports, Vitality, and The One advanced at 3-1, and Ninjas in Pyjamas, Natus Vincere, and Team Spirit were the last three teams in with 3-2 records.\n\nStage III standings set up the following Quarterfinals matchups, which take place on December 10th and 11th:\n\nG2 Esports vs. Ninjas in Pyjamas (December 10th, 17:00 SGT)\n\n📖 Читать полностью\n\nБерём на заметку 📌\n\n📢 Подписывайся: @cs2_me\n#cs2 #кс2 #counters"
-    }
-  ],
+  "news_recent": [],
   "comm_ids": {
     "gabefollower": {
       "id": "823560392576270336",
