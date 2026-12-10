@@ -1525,6 +1525,10 @@
     [
       1796892797,
       590802
+    ],
+    [
+      1796893277,
+      590802
     ]
   ],
   "online_peaks": {
@@ -1594,9 +1598,6 @@
     "2026-12-10": 590802
   },
   "recent_phrases": [
-    "💣 Твой канал про CS2 — {tag}",
-    "📌 Сохрани себе {tag}",
-    "🔔 Больше CS2 — в {tag}",
     "👉 Подписывайся на {tag}",
     "🎯 Свежий CS2 каждый день — {tag}",
     "👀 Следи за CS2 вместе с {tag}",
@@ -2093,7 +2094,10 @@
     "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
     "👀 Следи за CS2 вместе с {tag}",
     "🔥 {tag} — CS2 без воды",
-    "👉 Подписывайся на {tag}"
+    "👉 Подписывайся на {tag}",
+    "📡 Не пропусти важное: {tag}",
+    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
+    "⚡️ Всё самое свежее по CS2 — {tag}"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3861,9 +3865,10 @@
     "★ Sport Gloves | Amphibious",
     "★ Specialist Gloves | Buckshot",
     "AWP | Mortis",
-    "M4A1-S | Black Lotus"
+    "M4A1-S | Black Lotus",
+    "★ Moto Gloves | Blood Pressure"
   ],
-  "sod_day": "2026-12-09",
+  "sod_day": "2026-12-10",
   "ev_seen": [
     "Dreams & Nightmares Case",
     "Danger Zone Case",
