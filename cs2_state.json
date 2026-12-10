@@ -27,10 +27,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1796229546,
-      1045877
-    ],
-    [
       1796230929,
       1048931
     ],
@@ -1529,6 +1525,10 @@
     [
       1796920699,
       1022350
+    ],
+    [
+      1796922076,
+      1025149
     ]
   ],
   "online_peaks": {
@@ -1598,9 +1598,6 @@
     "2026-12-10": 1135086
   },
   "recent_phrases": [
-    "👀 Следи за CS2 вместе с {tag}",
-    "🎯 Свежий CS2 каждый день — {tag}",
-    "📡 Не пропусти важное: {tag}",
     "🔔 Больше CS2 — в {tag}",
     "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
     "👉 Подписывайся на {tag}",
@@ -2097,7 +2094,10 @@
     "📢 Подписывайся: {tag}",
     "👀 Следи за CS2 вместе с {tag}",
     "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
-    "🔥 {tag} — CS2 без воды"
+    "🔥 {tag} — CS2 без воды",
+    "📡 Не пропусти важное: {tag}",
+    "💣 Твой канал про CS2 — {tag}",
+    "🎯 Свежий CS2 каждый день — {tag}"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3902,9 +3902,11 @@
     "AK-47 | Inheritance",
     "★ Driver Gloves | Racing Green",
     "MP7 | Fade",
-    "Glock-18 | Shinobu"
+    "Glock-18 | Shinobu",
+    "M4A1-S | Printstream",
+    "★ Driver Gloves | Imperial Plaid"
   ],
-  "duel_week": "2026-49",
+  "duel_week": "2026-50",
   "report_week": "2026-49",
   "hltv_seen": [
     "hltvnews45673",
@@ -5188,17 +5190,17 @@
     "2026-11-24": 0
   },
   "duel": {
-    "date": "03.12",
-    "ts": 1796317303,
-    "poll_id": 1334,
+    "date": "10.12",
+    "ts": 1796922084,
+    "poll_id": 1490,
     "items": [
       {
-        "name": "MP7 | Fade (Minimal Wear)",
-        "price": 5.57
+        "name": "M4A1-S | Printstream (Field-Tested)",
+        "price": 134.5
       },
       {
-        "name": "Glock-18 | Shinobu (Minimal Wear)",
-        "price": 6.2
+        "name": "★ Driver Gloves | Imperial Plaid (Field-Tested)",
+        "price": 118.74
       }
     ]
   }
