@@ -1899,7 +1899,7 @@
     }
   ],
   "queue": [],
-  "font_day": "2026-12-10",
+  "font_day": "2026-12-11",
   "fonts_posted": [
     "Nunito Sans",
     "Caveat",
@@ -1962,7 +1962,8 @@
     "Shantell Sans",
     "Source Serif 4",
     "Plein",
-    "Overpass Mono"
+    "Overpass Mono",
+    "Balsamiq Sans"
   ],
   "quiz_day": "2026-12-10",
   "quiz_fonts": [
