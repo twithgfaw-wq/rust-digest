@@ -27,10 +27,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1796398713,
-      1168309
-    ],
-    [
       1796400092,
       1141317
     ],
@@ -1525,6 +1521,10 @@
     [
       1797089905,
       1303513
+    ],
+    [
+      1797091274,
+      1258178
     ]
   ],
   "online_peaks": {
@@ -1596,9 +1596,6 @@
     "2026-12-12": 1354307
   },
   "recent_phrases": [
-    "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
-    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
-    "💣 Твой канал про CS2 — {tag}",
     "🔔 Больше CS2 — в {tag}",
     "🔥 {tag} — CS2 без воды",
     "📌 Сохрани себе {tag}",
@@ -2095,7 +2092,10 @@
     "👉 Подписывайся на {tag}",
     "📡 Не пропусти важное: {tag}",
     "🔥 {tag} — CS2 без воды",
-    "📌 Сохрани себе {tag}"
+    "📌 Сохрани себе {tag}",
+    "⚡️ Всё самое свежее по CS2 — {tag}",
+    "📢 Подписывайся: {tag}",
+    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3756,15 +3756,8 @@
     "3854583247"
   ],
   "price_day": "2026-12-12",
-  "invest_day": "2026-12-11",
+  "invest_day": "2026-12-12",
   "invest_days": {
-    "2026-12-05": [
-      "Stockholm 2021 Challengers Sticker Capsule",
-      "Operation Bravo Case",
-      "Rio 2022 Dust II Souvenir Package",
-      "Anubis Collection Package",
-      "Paris 2023 Mirage Souvenir Package"
-    ],
     "2026-12-06": [
       "Stockholm 2021 Contenders Sticker Capsule",
       "Krakow 2017 Challengers Autograph Capsule",
@@ -3806,6 +3799,13 @@
       "Rio 2022 Dust II Souvenir Package",
       "Glove Case",
       "Operation Wildfire Case"
+    ],
+    "2026-12-12": [
+      "Krakow 2017 Challengers Autograph Capsule",
+      "Stockholm 2021 Contenders Sticker Capsule",
+      "eSports 2013 Winter Case",
+      "Paris 2023 Vertigo Souvenir Package",
+      "Huntsman Weapon Case"
     ]
   },
   "sod_seen": [
@@ -4262,36 +4262,6 @@
   "online_daily": "2026-12-11",
   "hltv_digest_day": "2026-11-06",
   "invest_log": [
-    {
-      "name": "eSports 2013 Winter Case",
-      "verdict": "avoid",
-      "price": 9.81,
-      "date": "2026-11-12"
-    },
-    {
-      "name": "Stockholm 2021 Dust II Souvenir Package",
-      "verdict": "buy",
-      "price": 3.36,
-      "date": "2026-11-12"
-    },
-    {
-      "name": "Paris 2023 Anubis Souvenir Package",
-      "verdict": "watch",
-      "price": 1.65,
-      "date": "2026-11-12"
-    },
-    {
-      "name": "Paris 2023 Mirage Souvenir Package",
-      "verdict": "buy",
-      "price": 2.31,
-      "date": "2026-11-12"
-    },
-    {
-      "name": "Huntsman Weapon Case",
-      "verdict": "watch",
-      "price": 6.53,
-      "date": "2026-11-12"
-    },
     {
       "name": "Winter Offensive Weapon Case",
       "verdict": "watch",
@@ -5161,6 +5131,36 @@
       "verdict": "avoid",
       "price": 1.8,
       "date": "2026-12-11"
+    },
+    {
+      "name": "Krakow 2017 Challengers Autograph Capsule",
+      "verdict": "watch",
+      "price": 21.18,
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Stockholm 2021 Contenders Sticker Capsule",
+      "verdict": "watch",
+      "price": 1.06,
+      "date": "2026-12-12"
+    },
+    {
+      "name": "eSports 2013 Winter Case",
+      "verdict": "avoid",
+      "price": 8.55,
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Paris 2023 Vertigo Souvenir Package",
+      "verdict": "watch",
+      "price": 1.94,
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Huntsman Weapon Case",
+      "verdict": "watch",
+      "price": 6.07,
+      "date": "2026-12-12"
     }
   ],
   "cs2_quiz_n": 28,
