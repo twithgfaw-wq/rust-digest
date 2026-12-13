@@ -28,10 +28,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1796486523,
-      1191303
-    ],
-    [
       1796488739,
       1129949
     ],
@@ -1550,6 +1546,10 @@
     [
       1797176349,
       1230377
+    ],
+    [
+      1797177734,
+      1193924
     ]
   ],
   "online_peaks": {
@@ -1622,9 +1622,6 @@
     "2026-12-13": 1289042
   },
   "recent_phrases": [
-    "👉 Подписывайся на {tag}",
-    "👀 Следи за CS2 вместе с {tag}",
-    "🎯 Свежий CS2 каждый день — {tag}",
     "📌 Сохрани себе {tag}",
     "🔥 {tag} — CS2 без воды",
     "🔔 Больше CS2 — в {tag}",
@@ -2121,7 +2118,10 @@
     "🔥 {tag} — CS2 без воды",
     "📌 Сохрани себе {tag}",
     "🔔 Больше CS2 — в {tag}",
-    "👉 Подписывайся на {tag}"
+    "👉 Подписывайся на {tag}",
+    "🎯 Свежий CS2 каждый день — {tag}",
+    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
+    "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot"
   ],
   "news_recent": [
     {
@@ -3790,15 +3790,8 @@
     "3855154435"
   ],
   "price_day": "2026-12-13",
-  "invest_day": "2026-12-12",
+  "invest_day": "2026-12-13",
   "invest_days": {
-    "2026-12-06": [
-      "Stockholm 2021 Contenders Sticker Capsule",
-      "Krakow 2017 Challengers Autograph Capsule",
-      "eSports 2013 Winter Case",
-      "Huntsman Weapon Case",
-      "Spectrum Case"
-    ],
     "2026-12-07": [
       "Winter Offensive Weapon Case",
       "Paris 2023 Overpass Souvenir Package",
@@ -3840,6 +3833,13 @@
       "eSports 2013 Winter Case",
       "Paris 2023 Vertigo Souvenir Package",
       "Huntsman Weapon Case"
+    ],
+    "2026-12-13": [
+      "Paris 2023 Ancient Souvenir Package",
+      "Winter Offensive Weapon Case",
+      "Falchion Case",
+      "Paris 2023 Overpass Souvenir Package",
+      "eSports 2014 Summer Case"
     ]
   },
   "sod_seen": [
@@ -4299,36 +4299,6 @@
   "online_daily": "2026-12-12",
   "hltv_digest_day": "2026-11-06",
   "invest_log": [
-    {
-      "name": "Winter Offensive Weapon Case",
-      "verdict": "watch",
-      "price": 8.2,
-      "date": "2026-11-13"
-    },
-    {
-      "name": "CS:GO Weapon Case",
-      "verdict": "watch",
-      "price": 91.34,
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Anubis Collection Package",
-      "verdict": "watch",
-      "price": 1.58,
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Operation Phoenix Weapon Case",
-      "verdict": "watch",
-      "price": 3.04,
-      "date": "2026-11-13"
-    },
-    {
-      "name": "Stockholm 2021 Ancient Souvenir Package",
-      "verdict": "buy",
-      "price": 2.88,
-      "date": "2026-11-13"
-    },
     {
       "name": "Operation Bravo Case",
       "verdict": "watch",
@@ -5198,10 +5168,40 @@
       "verdict": "watch",
       "price": 6.07,
       "date": "2026-12-12"
+    },
+    {
+      "name": "Paris 2023 Ancient Souvenir Package",
+      "verdict": "watch",
+      "price": 5.15,
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Winter Offensive Weapon Case",
+      "verdict": "watch",
+      "price": 7.81,
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Falchion Case",
+      "verdict": "avoid",
+      "price": 1.01,
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Paris 2023 Overpass Souvenir Package",
+      "verdict": "watch",
+      "price": 1.68,
+      "date": "2026-12-13"
+    },
+    {
+      "name": "eSports 2014 Summer Case",
+      "verdict": "avoid",
+      "price": 8.03,
+      "date": "2026-12-13"
     }
   ],
-  "cs2_quiz_n": 28,
-  "cs2_quiz_day": "2026-12-11",
+  "cs2_quiz_n": 29,
+  "cs2_quiz_day": "2026-12-13",
   "cs2_index_steam": {
     "2026-10-23": 11,
     "2026-10-24": 12,
