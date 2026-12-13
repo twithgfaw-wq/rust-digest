@@ -2055,9 +2055,6 @@
     "ws_3848764680"
   ],
   "recent_phrases": [
-    "🪓 Свежий Rust каждый день — {tag}",
-    "Какой из них забрали бы себе? 🤔",
-    "Новинки от {n} {a_gen} — {k} {works}",
     "😮",
     " — ",
     "свежий улов из мастерской",
@@ -2554,7 +2551,10 @@
     "📌 Сохрани себе {tag}",
     "🎞 Новый ролик на канале {author}",
     "Кто уже посмотрел? 👀",
-    "⚡️ Всё самое свежее по Rust — {tag}"
+    "⚡️ Всё самое свежее по Rust — {tag}",
+    "Ждём их в магазине? 🤞",
+    "👑 Кто правит воркшопом на этой неделе",
+    "🪓 Свежий Rust каждый день — {tag}"
   ],
   "store_seen": [
     "10198",
@@ -2778,10 +2778,6 @@
     "71905"
   ],
   "online_log": [
-    [
-      1796482936,
-      132820
-    ],
     [
       1796485152,
       134305
@@ -4261,6 +4257,10 @@
     [
       1797172766,
       120836
+    ],
+    [
+      1797174146,
+      121564
     ]
   ],
   "online_peaks": {
@@ -4332,7 +4332,7 @@
     "2026-12-10": 107701,
     "2026-12-11": 124672,
     "2026-12-12": 132753,
-    "2026-12-13": 120836
+    "2026-12-13": 121564
   },
   "x_last_id": "2125605504168665446",
   "market_snaps": {
@@ -4691,11 +4691,11 @@
       "7fd1fe23-2446-40a6-b14e-80ee5daa260a": 182
     }
   },
-  "top_ts": 1796914896,
+  "top_ts": 1797174150,
   "top_last": [
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3852482684",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3851681697",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3852484632"
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3852609052",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3851681697"
   ],
   "elite_last_ts": 1796824908,
   "elite_slot": "2026-12-09-16",
@@ -4850,9 +4850,6 @@
     "2116263247032771019"
   ],
   "top_shown": [
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3836647535",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3835897215",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3835998842",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3840205042",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3840124383",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3840418778",
@@ -4879,7 +4876,10 @@
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3850522264",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3852482684",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3851681697",
-    "https://steamcommunity.com/sharedfiles/filedetails/?id=3852484632"
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3852484632",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3852482684",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3852609052",
+    "https://steamcommunity.com/sharedfiles/filedetails/?id=3851681697"
   ],
   "rust_quiz_n": 29,
   "rust_quiz_day": "2026-12-12",
