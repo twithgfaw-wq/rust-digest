@@ -28,10 +28,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1796572929,
-      1143752
-    ],
-    [
       1796575149,
       1106986
     ],
@@ -1542,6 +1538,10 @@
     [
       1797262751,
       1059079
+    ],
+    [
+      1797264132,
+      1032762
     ]
   ],
   "online_peaks": {
@@ -1615,9 +1615,6 @@
     "2026-12-14": 1161083
   },
   "recent_phrases": [
-    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
-    "📌 Сохрани себе {tag}",
-    "🔥 {tag} — CS2 без воды",
     "🎯 Свежий CS2 каждый день — {tag}",
     "⚡️ Всё самое свежее по CS2 — {tag}",
     "👉 Подписывайся на {tag}",
@@ -2114,7 +2111,10 @@
     "👉 Подписывайся на {tag}",
     "👀 Следи за CS2 вместе с {tag}",
     "📡 Не пропусти важное: {tag}",
-    "💣 Твой канал про CS2 — {tag}"
+    "💣 Твой канал про CS2 — {tag}",
+    "📌 Сохрани себе {tag}",
+    "🔔 Больше CS2 — в {tag}",
+    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3781,15 +3781,8 @@
     "3855920600"
   ],
   "price_day": "2026-12-14",
-  "invest_day": "2026-12-13",
+  "invest_day": "2026-12-14",
   "invest_days": {
-    "2026-12-07": [
-      "Winter Offensive Weapon Case",
-      "Paris 2023 Overpass Souvenir Package",
-      "CS:GO Weapon Case",
-      "Austin 2025 Dust II Souvenir Highlight Package",
-      "Paris 2023 Anubis Souvenir Package"
-    ],
     "2026-12-08": [
       "Operation Bravo Case",
       "Stockholm 2021 Challengers Sticker Capsule",
@@ -3831,6 +3824,13 @@
       "Falchion Case",
       "Paris 2023 Overpass Souvenir Package",
       "eSports 2014 Summer Case"
+    ],
+    "2026-12-14": [
+      "Glove Case",
+      "Rio 2022 Dust II Souvenir Package",
+      "Operation Bravo Case",
+      "Stockholm 2021 Challengers Sticker Capsule",
+      "Operation Vanguard Weapon Case"
     ]
   },
   "sod_seen": [
@@ -4292,36 +4292,6 @@
   "online_daily": "2026-12-13",
   "hltv_digest_day": "2026-11-06",
   "invest_log": [
-    {
-      "name": "Operation Bravo Case",
-      "verdict": "watch",
-      "price": 51.1,
-      "date": "2026-11-14"
-    },
-    {
-      "name": "Shadow Case",
-      "verdict": "watch",
-      "price": 1.32,
-      "date": "2026-11-14"
-    },
-    {
-      "name": "Rio 2022 Dust II Souvenir Package",
-      "verdict": "buy",
-      "price": 2.58,
-      "date": "2026-11-14"
-    },
-    {
-      "name": "Stockholm 2021 Challengers Sticker Capsule",
-      "verdict": "buy",
-      "price": 1.42,
-      "date": "2026-11-14"
-    },
-    {
-      "name": "eSports 2014 Summer Case",
-      "verdict": "watch",
-      "price": 9.49,
-      "date": "2026-11-14"
-    },
     {
       "name": "eSports 2013 Winter Case",
       "verdict": "avoid",
@@ -5191,6 +5161,36 @@
       "verdict": "avoid",
       "price": 8.03,
       "date": "2026-12-13"
+    },
+    {
+      "name": "Glove Case",
+      "verdict": "avoid",
+      "price": 7.71,
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Rio 2022 Dust II Souvenir Package",
+      "verdict": "watch",
+      "price": 2.33,
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Operation Bravo Case",
+      "verdict": "watch",
+      "price": 45.94,
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Stockholm 2021 Challengers Sticker Capsule",
+      "verdict": "watch",
+      "price": 1.27,
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Operation Vanguard Weapon Case",
+      "verdict": "avoid",
+      "price": 3.21,
+      "date": "2026-12-14"
     }
   ],
   "cs2_quiz_n": 29,
