@@ -1969,12 +1969,11 @@
     "STIX Two Text",
     "Kola"
   ],
-  "quiz_day": "2026-12-14",
+  "quiz_day": "2026-12-15",
   "quiz_fonts": [
     "Saira Condensed"
   ],
   "quiz_brands": [
-    "WhatsApp",
     "Ryanair",
     "Starbucks",
     "Google",
@@ -2033,7 +2032,8 @@
     "Red Bull",
     "Microsoft",
     "Amazon",
-    "Pepsi"
+    "Pepsi",
+    "Mastercard"
   ],
   "cases_posted": [
     "https://abduzeedo.com/polestar-4-lundgrenlindqvist-poster-design/",
