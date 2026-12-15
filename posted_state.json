@@ -2680,10 +2680,6 @@
   ],
   "online_log": [
     [
-      1796662936,
-      114141
-    ],
-    [
       1796665158,
       115688
     ],
@@ -4154,6 +4150,10 @@
     [
       1797352760,
       101714
+    ],
+    [
+      1797354157,
+      102616
     ]
   ],
   "online_peaks": {
@@ -4227,7 +4227,7 @@
     "2026-12-12": 132753,
     "2026-12-13": 123428,
     "2026-12-14": 108122,
-    "2026-12-15": 101714
+    "2026-12-15": 102616
   },
   "x_last_id": "2125605504168665446",
   "market_snaps": {
@@ -4782,22 +4782,5 @@
   "last_lb_week": "2026-50",
   "wipe_eve": "2026-12-02",
   "wipe_day": "2026-12-03",
-  "online_record_ts": 1794070932,
-  "rduel": {
-    "date": "08.12",
-    "ts": 1796749389,
-    "poll_id": 1246,
-    "items": [
-      {
-        "name": "Infected SAP",
-        "price": 173,
-        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/71319_small.png?1811636581"
-      },
-      {
-        "name": "Tempered Waterpipe Shotgun",
-        "price": 158,
-        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/70604_small.png?2198415719"
-      }
-    ]
-  }
+  "online_record_ts": 1794070932
 }
