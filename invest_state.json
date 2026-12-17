@@ -1085,7 +1085,7 @@
           "icon": "https://files.facepunch.com/rust/icons/inventory/rust/71507_small.png?591571793"
         }
       ],
-      "tries": 3
+      "tries": 4
     },
     "2026-11-19-1636": {
       "start": "2026-11-19T16:36:29.076Z",
@@ -1187,7 +1187,7 @@
           "icon": "https://files.facepunch.com/rust/icons/inventory/rust/71601_small.png?2201608760"
         }
       ],
-      "tries": 2
+      "tries": 3
     }
   }
 }
