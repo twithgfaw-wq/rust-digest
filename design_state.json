@@ -1971,12 +1971,11 @@
     "Manrope",
     "Unbounded"
   ],
-  "quiz_day": "2026-12-16",
+  "quiz_day": "2026-12-17",
   "quiz_fonts": [
     "Saira Condensed"
   ],
   "quiz_brands": [
-    "Starbucks",
     "Google",
     "FedEx",
     "LEGO",
@@ -2035,7 +2034,8 @@
     "Amazon",
     "Pepsi",
     "Mastercard",
-    "UPS"
+    "UPS",
+    "Slack"
   ],
   "cases_posted": [
     "https://abduzeedo.com/polestar-4-lundgrenlindqvist-poster-design/",
