@@ -30,10 +30,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1796834324,
-      1077121
-    ],
-    [
       1796835707,
       1075079
     ],
@@ -1536,6 +1532,10 @@
     [
       1797525500,
       1011895
+    ],
+    [
+      1797526887,
+      1026252
     ]
   ],
   "online_peaks": {
@@ -1612,9 +1612,6 @@
     "2026-12-17": 1176965
   },
   "recent_phrases": [
-    "👀 Следи за CS2 вместе с {tag}",
-    "📡 Не пропусти важное: {tag}",
-    "🎯 Свежий CS2 каждый день — {tag}",
     "📢 Подписывайся: {tag}",
     "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
     "⚡️ Всё самое свежее по CS2 — {tag}",
@@ -2111,7 +2108,10 @@
     "🔔 Больше CS2 — в {tag}",
     "📡 Не пропусти важное: {tag}",
     "💣 Твой канал про CS2 — {tag}",
-    "👀 Следи за CS2 вместе с {tag}"
+    "👀 Следи за CS2 вместе с {tag}",
+    "🔥 {tag} — CS2 без воды",
+    "👉 Подписывайся на {tag}",
+    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro"
   ],
   "news_recent": [
     {
@@ -3956,9 +3956,11 @@
     "MP7 | Fade",
     "Glock-18 | Shinobu",
     "M4A1-S | Printstream",
-    "★ Driver Gloves | Imperial Plaid"
+    "★ Driver Gloves | Imperial Plaid",
+    "M4A1-S | Black Lotus",
+    "Zeus x27 | Charged Up"
   ],
-  "duel_week": "2026-50",
+  "duel_week": "2026-51",
   "report_week": "2026-50",
   "hltv_seen": [
     "hltvnews45673",
@@ -5251,20 +5253,20 @@
     "2026-11-23": 13,
     "2026-11-24": 0
   },
+  "online_record_ts": 1797084077,
   "duel": {
-    "date": "10.12",
-    "ts": 1796922084,
-    "poll_id": 1490,
+    "date": "17.12",
+    "ts": 1797526893,
+    "poll_id": 1657,
     "items": [
       {
-        "name": "M4A1-S | Printstream (Field-Tested)",
-        "price": 134.5
+        "name": "M4A1-S | Black Lotus (Factory New)",
+        "price": 9.04
       },
       {
-        "name": "★ Driver Gloves | Imperial Plaid (Field-Tested)",
-        "price": 118.74
+        "name": "Zeus x27 | Charged Up (Factory New)",
+        "price": 10.67
       }
     ]
-  },
-  "online_record_ts": 1797084077
+  }
 }
