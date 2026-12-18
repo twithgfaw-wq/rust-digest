@@ -1,6 +1,6 @@
 {
  "rust_news_Pro": {
-  "updated": "2026-12-17T23:54:51.956792+00:00",
+  "updated": "2026-12-18T23:55:44.180259+00:00",
   "posts": [
    {
     "id": 1,
@@ -9875,7 +9875,7 @@
    {
     "id": 1303,
     "date": "2026-12-15T09:02:22+00:00",
-    "views": 13,
+    "views": 14,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9974,7 +9974,7 @@
    {
     "id": 1312,
     "date": "2026-12-16T08:02:52+00:00",
-    "views": 12,
+    "views": 13,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9985,7 +9985,7 @@
    {
     "id": 1313,
     "date": "2026-12-16T11:02:30+00:00",
-    "views": 12,
+    "views": 13,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10062,7 +10062,7 @@
    {
     "id": 1320,
     "date": "2026-12-17T09:01:38+00:00",
-    "views": 13,
+    "views": 14,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10073,7 +10073,7 @@
    {
     "id": 1322,
     "date": "2026-12-17T11:01:40+00:00",
-    "views": 14,
+    "views": 15,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10084,7 +10084,7 @@
    {
     "id": 1323,
     "date": "2026-12-17T11:38:40+00:00",
-    "views": 18,
+    "views": 19,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10095,7 +10095,7 @@
    {
     "id": 1324,
     "date": "2026-12-17T18:01:34+00:00",
-    "views": 15,
+    "views": 18,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -10106,18 +10106,73 @@
    {
     "id": 1325,
     "date": "2026-12-17T18:56:51+00:00",
-    "views": 27,
+    "views": 32,
     "reactions": {},
     "react_total": 0,
     "media": "text",
     "voters": null,
     "rubric": "#принято",
     "head": "🎊 Facepunch добавили новые скины — кого приняли"
+   },
+   {
+    "id": 1326,
+    "date": "2026-12-18T07:38:50+00:00",
+    "views": 13,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "🏆 Видео дня по Rust — Hedge"
+   },
+   {
+    "id": 1327,
+    "date": "2026-12-18T08:03:28+00:00",
+    "views": 12,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА RUST: 30 — ХОЛОДНО"
+   },
+   {
+    "id": 1328,
+    "date": "2026-12-18T11:01:46+00:00",
+    "views": 10,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "💸 Для инвесторов в скины: сводка цен"
+   },
+   {
+    "id": 1329,
+    "date": "2026-12-18T12:01:33+00:00",
+    "views": 10,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "🎬 Время для просмотра: новинка от Hedge"
+   },
+   {
+    "id": 1330,
+    "date": "2026-12-18T18:01:56+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "👥 Сколько людей сейчас на островах Rust"
    }
   ]
  },
  "cs2_me": {
-  "updated": "2026-12-17T23:56:18.971020+00:00",
+  "updated": "2026-12-18T23:57:08.694333+00:00",
   "posts": [
    {
     "id": 1,
@@ -18742,6 +18797,105 @@
     "id": 1659,
     "date": "2026-12-17T18:01:26+00:00",
     "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1663,
+    "date": "2026-12-18T08:04:34+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА CS2: 82 — ЖАРА"
+   },
+   {
+    "id": 1664,
+    "date": "2026-12-18T09:01:28+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Скин дня",
+    "head": "✨ СКИН ДНЯ"
+   },
+   {
+    "id": 1665,
+    "date": "2026-12-18T10:01:31+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1669,
+    "date": "2026-12-18T14:01:33+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "💹 МАРКЕТ CS2 · ЗА НЕДЕЛЮ"
+   },
+   {
+    "id": 1670,
+    "date": "2026-12-18T14:01:41+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1674,
+    "date": "2026-12-18T16:02:28+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "💼 Инвест",
+    "head": "💼 ИНВЕСТИЦИИ CS2 · ТОП-5 ДНЯ"
+   },
+   {
+    "id": 1680,
+    "date": "2026-12-18T16:02:34+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "без рубрики",
+    "head": ""
+   },
+   {
+    "id": 1681,
+    "date": "2026-12-18T18:01:46+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "🔢 Онлайн Counter-Strike 2: свежие цифры"
+   },
+   {
+    "id": 1682,
+    "date": "2026-12-18T18:01:53+00:00",
+    "views": 3,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
