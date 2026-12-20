@@ -1974,12 +1974,11 @@
     "Days One",
     "Science Gothic"
   ],
-  "quiz_day": "2026-12-19",
+  "quiz_day": "2026-12-20",
   "quiz_fonts": [
     "Saira Condensed"
   ],
   "quiz_brands": [
-    "LEGO",
     "McDonald's",
     "Burger King",
     "DHL",
@@ -2038,7 +2037,8 @@
     "UPS",
     "Slack",
     "WhatsApp",
-    "Lidl"
+    "Lidl",
+    "LEGO"
   ],
   "cases_posted": [
     "https://abduzeedo.com/polestar-4-lundgrenlindqvist-poster-design/",
