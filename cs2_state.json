@@ -30,10 +30,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1797262751,
-      1059079
-    ],
-    [
       1797264132,
       1032762
     ],
@@ -1572,6 +1568,10 @@
     [
       1797953907,
       1099316
+    ],
+    [
+      1797955291,
+      1063953
     ]
   ],
   "online_peaks": {
@@ -1653,9 +1653,6 @@
     "2026-12-22": 1199654
   },
   "recent_phrases": [
-    "📡 Не пропусти важное: {tag}",
-    "👀 Следи за CS2 вместе с {tag}",
-    "🔥 {tag} — CS2 без воды",
     "📌 Сохрани себе {tag}",
     "👉 Подписывайся на {tag}",
     "💣 Твой канал про CS2 — {tag}",
@@ -2152,7 +2149,10 @@
     "👀 Следи за CS2 вместе с {tag}",
     "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
     "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
-    "🔔 Больше CS2 — в {tag}"
+    "🔔 Больше CS2 — в {tag}",
+    "🎯 Свежий CS2 каждый день — {tag}",
+    "📌 Сохрани себе {tag}",
+    "⚡️ Всё самое свежее по CS2 — {tag}"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3842,15 +3842,8 @@
     "3860975570"
   ],
   "price_day": "2026-12-22",
-  "invest_day": "2026-12-21",
+  "invest_day": "2026-12-22",
   "invest_days": {
-    "2026-12-15": [
-      "Stockholm 2021 Contenders Sticker Capsule",
-      "Krakow 2017 Challengers Autograph Capsule",
-      "Paris 2023 Vertigo Souvenir Package",
-      "eSports 2013 Winter Case",
-      "Operation Wildfire Case"
-    ],
     "2026-12-16": [
       "Paris 2023 Ancient Souvenir Package",
       "Winter Offensive Weapon Case",
@@ -3892,6 +3885,13 @@
       "Operation Wildfire Case",
       "CS:GO Weapon Case",
       "eSports 2013 Winter Case"
+    ],
+    "2026-12-22": [
+      "Operation Broken Fang Case",
+      "eSports 2014 Summer Case",
+      "Horizon Case",
+      "Falchion Case",
+      "Winter Offensive Weapon Case"
     ]
   },
   "sod_seen": [
@@ -4371,36 +4371,6 @@
   "online_daily": "2026-12-21",
   "hltv_digest_day": "2026-11-06",
   "invest_log": [
-    {
-      "name": "Winter Offensive Weapon Case",
-      "verdict": "buy",
-      "price": 8.18,
-      "date": "2026-11-22"
-    },
-    {
-      "name": "CS:GO Weapon Case",
-      "verdict": "watch",
-      "price": 87.74,
-      "date": "2026-11-22"
-    },
-    {
-      "name": "Anubis Collection Package",
-      "verdict": "watch",
-      "price": 1.52,
-      "date": "2026-11-22"
-    },
-    {
-      "name": "eSports 2014 Summer Case",
-      "verdict": "avoid",
-      "price": 8.58,
-      "date": "2026-11-22"
-    },
-    {
-      "name": "Stockholm 2021 Dust II Souvenir Package",
-      "verdict": "watch",
-      "price": 3.23,
-      "date": "2026-11-22"
-    },
     {
       "name": "Stockholm 2021 Challengers Sticker Capsule",
       "verdict": "buy",
@@ -5270,10 +5240,40 @@
       "verdict": "avoid",
       "price": 8.82,
       "date": "2026-12-21"
+    },
+    {
+      "name": "Operation Broken Fang Case",
+      "verdict": "watch",
+      "price": 4.09,
+      "date": "2026-12-22"
+    },
+    {
+      "name": "eSports 2014 Summer Case",
+      "verdict": "watch",
+      "price": 8.98,
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Horizon Case",
+      "verdict": "watch",
+      "price": 1.01,
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Falchion Case",
+      "verdict": "avoid",
+      "price": 1.03,
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Winter Offensive Weapon Case",
+      "verdict": "watch",
+      "price": 7.76,
+      "date": "2026-12-22"
     }
   ],
-  "cs2_quiz_n": 32,
-  "cs2_quiz_day": "2026-12-20",
+  "cs2_quiz_n": 33,
+  "cs2_quiz_day": "2026-12-22",
   "cs2_index_steam": {
     "2026-10-23": 11,
     "2026-10-24": 12,
