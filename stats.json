@@ -1,6 +1,6 @@
 {
  "rust_news_Pro": {
-  "updated": "2026-12-20T23:52:59.589269+00:00",
+  "updated": "2026-12-22T02:26:11.318587+00:00",
   "posts": [
    {
     "id": 1,
@@ -10216,7 +10216,7 @@
    {
     "id": 1336,
     "date": "2026-12-19T15:02:23+00:00",
-    "views": 12,
+    "views": 13,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10227,7 +10227,7 @@
    {
     "id": 1337,
     "date": "2026-12-19T16:02:53+00:00",
-    "views": 9,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -10238,7 +10238,7 @@
    {
     "id": 1338,
     "date": "2026-12-19T16:38:44+00:00",
-    "views": 10,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10249,7 +10249,7 @@
    {
     "id": 1339,
     "date": "2026-12-19T18:01:41+00:00",
-    "views": 10,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -10260,7 +10260,7 @@
    {
     "id": 1340,
     "date": "2026-12-19T21:01:44+00:00",
-    "views": 10,
+    "views": 14,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10304,7 +10304,7 @@
    {
     "id": 1353,
     "date": "2026-12-20T17:01:47+00:00",
-    "views": 10,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10326,7 +10326,7 @@
    {
     "id": 1355,
     "date": "2026-12-20T19:01:41+00:00",
-    "views": 9,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10337,18 +10337,128 @@
    {
     "id": 1357,
     "date": "2026-12-20T20:53:28+00:00",
-    "views": 6,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
     "voters": null,
     "rubric": "🎬 Видео",
     "head": "👀 У Hedge вышло новое видео — смотрим"
+   },
+   {
+    "id": 1358,
+    "date": "2026-12-21T07:01:52+00:00",
+    "views": 11,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🏆 Конкурс",
+    "head": "🔮 КОНКУРС — включаем интуицию: что примут Facepunch?"
+   },
+   {
+    "id": 1359,
+    "date": "2026-12-21T08:02:18+00:00",
+    "views": 10,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА RUST: 13 — МОРОЗ"
+   },
+   {
+    "id": 1360,
+    "date": "2026-12-21T09:01:49+00:00",
+    "views": 10,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🏆 ЛУЧШЕЕ ИЗ ВОРКШОПА — подборка свежих работ"
+   },
+   {
+    "id": 1365,
+    "date": "2026-12-21T11:01:56+00:00",
+    "views": 11,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "💹 Маркет Rust — главные движения цен"
+   },
+   {
+    "id": 1366,
+    "date": "2026-12-21T14:02:01+00:00",
+    "views": 12,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 ЛУЧШЕЕ ИЗ ВОРКШОПА: что выкатили авторы"
+   },
+   {
+    "id": 1373,
+    "date": "2026-12-21T14:38:44+00:00",
+    "views": 9,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🏆 Конкурс",
+    "head": "🎯 КОНКУРС НЕДЕЛИ: угадай будущий скин Rust"
+   },
+   {
+    "id": 1374,
+    "date": "2026-12-21T16:03:48+00:00",
+    "views": 9,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "без рубрики",
+    "head": ""
+   },
+   {
+    "id": 1375,
+    "date": "2026-12-21T18:01:42+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "⚡️ Rust сегодня: сколько игроков в сети"
+   },
+   {
+    "id": 1376,
+    "date": "2026-12-21T18:38:34+00:00",
+    "views": 10,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "📡 Hedge снова на связи — новое видео"
+   },
+   {
+    "id": 1377,
+    "date": "2026-12-21T19:01:08+00:00",
+    "views": 10,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🔥 ЛУЧШЕЕ ИЗ ВОРКШОПА — три автора — три стиля"
    }
   ]
  },
  "cs2_me": {
-  "updated": "2026-12-20T23:54:27.829726+00:00",
+  "updated": "2026-12-22T02:27:30.675082+00:00",
   "posts": [
    {
     "id": 1,
@@ -19236,7 +19346,7 @@
    {
     "id": 1720,
     "date": "2026-12-20T16:02:16+00:00",
-    "views": 2,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -19247,7 +19357,7 @@
    {
     "id": 1726,
     "date": "2026-12-20T16:02:23+00:00",
-    "views": 2,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -19258,7 +19368,7 @@
    {
     "id": 1727,
     "date": "2026-12-20T18:01:25+00:00",
-    "views": 2,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -19269,13 +19379,90 @@
    {
     "id": 1728,
     "date": "2026-12-20T18:01:32+00:00",
-    "views": 2,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
     "voters": null,
     "rubric": "🎨 Мастерская",
     "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1732,
+    "date": "2026-12-21T08:04:36+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА CS2: 94 — ЖАРА"
+   },
+   {
+    "id": 1733,
+    "date": "2026-12-21T09:01:25+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Скин дня",
+    "head": "✨ СКИН ДНЯ"
+   },
+   {
+    "id": 1734,
+    "date": "2026-12-21T10:01:41+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1738,
+    "date": "2026-12-21T14:01:38+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "💹 МАРКЕТ CS2 · ЗА НЕДЕЛЮ"
+   },
+   {
+    "id": 1739,
+    "date": "2026-12-21T14:01:43+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1743,
+    "date": "2026-12-21T16:02:25+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "💼 Инвест",
+    "head": "💼 ИНВЕСТИЦИИ CS2 · ТОП-5 ДНЯ"
+   },
+   {
+    "id": 1749,
+    "date": "2026-12-21T18:01:31+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "⚡️ CS2 сегодня: сколько игроков в сети"
    }
   ]
  }
