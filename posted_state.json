@@ -1,9 +1,5 @@
 {
   "posted_ids": [
-    "ws_3836921745",
-    "ws_3836859289",
-    "ws_3837172417",
-    "ws_3836978610",
     "ws_3837048390",
     "ws_3836948000",
     "ws_3836977249",
@@ -499,7 +495,11 @@
     "ws_3860739411",
     "ws_3860747425",
     "ws_3860779222",
-    "yt_mirLYcRXj44"
+    "yt_mirLYcRXj44",
+    "ws_3860567493",
+    "ws_3860568604",
+    "ws_3860555177",
+    "ws_3860566262"
   ],
   "ws_albums": [
     1796647150,
@@ -1990,12 +1990,6 @@
     "ws_3852789280"
   ],
   "recent_phrases": [
-    "🔥 Новые скины уже в продаже",
-    "🪓 Свежий Rust каждый день — {tag}",
-    "📡 {author} снова на связи — новое видео",
-    "Кто уже посмотрел? 👀",
-    "🎯 Играешь и в CS2? Новости и скины — в @cs2_me",
-    "💰 Что творится с ценами на скины Rust",
     "Инвестиции в скины — дело тонкое 💼",
     "🟥 {tag} — всё о Rust",
     "👀 У {author} вышло новое видео — смотрим",
@@ -2489,7 +2483,13 @@
     "⚡️",
     ": ",
     "новинки, которые цепляют",
-    "👀 Следи за Rust вместе с {tag}"
+    "👀 Следи за Rust вместе с {tag}",
+    "Какой вариант нравится больше? 🔥",
+    "Свежие работы от {n} {a_gen}",
+    "🔥",
+    " — ",
+    "подборка свежих работ",
+    "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot"
   ],
   "store_seen": [
     "10198",
@@ -2746,10 +2746,6 @@
     "72022"
   ],
   "online_log": [
-    [
-      1797266368,
-      106147
-    ],
     [
       1797267751,
       107609
@@ -4325,6 +4321,10 @@
     [
       1797957526,
       111999
+    ],
+    [
+      1797958900,
+      113102
     ]
   ],
   "online_peaks": {
@@ -4405,7 +4405,7 @@
     "2026-12-19": 135833,
     "2026-12-20": 126749,
     "2026-12-21": 121012,
-    "2026-12-22": 111999
+    "2026-12-22": 113102
   },
   "x_last_id": "2125605504168665446",
   "market_snaps": {
@@ -4824,8 +4824,8 @@
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3860739411",
     "https://steamcommunity.com/sharedfiles/filedetails/?id=3859583073"
   ],
-  "elite_last_ts": 1797930084,
-  "elite_slot": "2026-12-22-11",
+  "elite_last_ts": 1797958889,
+  "elite_slot": "2026-12-22-16",
   "market_day": "2026-12-22",
   "online_daily": "2026-12-21",
   "rsod_seen": [
@@ -4888,9 +4888,11 @@
     "Infected SAP",
     "Tempered Waterpipe Shotgun",
     "Wickwarden Metal Double Door",
-    "Skull"
+    "Skull",
+    "Blood Moon Sheet Metal Door",
+    "Apotheosis of War Wood Gloves"
   ],
-  "rduel_week": "2026-51",
+  "rduel_week": "2026-52",
   "rust_index": {
     "2026-11-23": 0,
     "2026-11-24": 0,
@@ -5017,19 +5019,19 @@
   "wipe_day": "2026-12-03",
   "online_record_ts": 1794070932,
   "rduel": {
-    "date": "15.12",
-    "ts": 1797356414,
-    "poll_id": 1308,
+    "date": "22.12",
+    "ts": 1797958998,
+    "poll_id": 1397,
     "items": [
       {
-        "name": "Wickwarden Metal Double Door",
-        "price": 246,
-        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/71324_small.png?3128832812"
+        "name": "Blood Moon Sheet Metal Door",
+        "price": 126,
+        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/71323_small.png?3745905113"
       },
       {
-        "name": "Skull",
-        "price": 275.5,
-        "icon": "https://steamcommunity-a.akamaihd.net/economy/image/6TMcQ7eX6E0EZl2byXi7vaVKyDk_zQLX05x6eLCFM9neAckxGDf7qU2e2gu64OnAeQ7835Je5WvCfCk4nReh8DEiv5dbOqA4pbM-Rf2_NBX0XgQ"
+        "name": "Apotheosis of War Wood Gloves",
+        "price": 142,
+        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/71009_small.png?3001662664"
       }
     ]
   }
