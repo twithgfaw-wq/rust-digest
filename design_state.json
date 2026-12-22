@@ -1899,7 +1899,7 @@
     }
   ],
   "queue": [],
-  "font_day": "2026-12-21",
+  "font_day": "2026-12-22",
   "fonts_posted": [
     "Nunito Sans",
     "Caveat",
@@ -1973,7 +1973,8 @@
     "Stardom",
     "Days One",
     "Science Gothic",
-    "Boxing"
+    "Boxing",
+    "IBM Plex Sans"
   ],
   "quiz_day": "2026-12-21",
   "quiz_fonts": [
