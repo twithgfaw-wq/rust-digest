@@ -1584,6 +1584,10 @@
     [
       1798040784,
       1169214
+    ],
+    [
+      1798041690,
+      1148149
     ]
   ],
   "online_peaks": {
@@ -1666,9 +1670,6 @@
     "2026-12-23": 1304068
   },
   "recent_phrases": [
-    "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
-    "👉 Подписывайся на {tag}",
-    "⚡️ Всё самое свежее по CS2 — {tag}",
     "📡 Не пропусти важное: {tag}",
     "📢 Подписывайся: {tag}",
     "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
@@ -2165,7 +2166,10 @@
     "📢 Подписывайся: {tag}",
     "🔔 Больше CS2 — в {tag}",
     "🔥 {tag} — CS2 без воды",
-    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro"
+    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
+    "⚡️ Всё самое свежее по CS2 — {tag}",
+    "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
+    "📡 Не пропусти важное: {tag}"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3858,15 +3862,8 @@
     "3861515674"
   ],
   "price_day": "2026-12-23",
-  "invest_day": "2026-12-22",
+  "invest_day": "2026-12-23",
   "invest_days": {
-    "2026-12-16": [
-      "Paris 2023 Ancient Souvenir Package",
-      "Winter Offensive Weapon Case",
-      "Falchion Case",
-      "eSports 2014 Summer Case",
-      "Operation Broken Fang Case"
-    ],
     "2026-12-17": [
       "Rio 2022 Dust II Souvenir Package",
       "Glove Case",
@@ -3908,6 +3905,13 @@
       "Horizon Case",
       "Falchion Case",
       "Winter Offensive Weapon Case"
+    ],
+    "2026-12-23": [
+      "Operation Riptide Case",
+      "Operation Phoenix Weapon Case",
+      "Rio 2022 Dust II Souvenir Package",
+      "Glove Case",
+      "Operation Breakout Weapon Case"
     ]
   },
   "sod_seen": [
@@ -4388,36 +4392,6 @@
   "online_daily": "2026-12-22",
   "hltv_digest_day": "2026-11-06",
   "invest_log": [
-    {
-      "name": "Stockholm 2021 Challengers Sticker Capsule",
-      "verdict": "buy",
-      "price": 1.59,
-      "date": "2026-11-23"
-    },
-    {
-      "name": "Operation Bravo Case",
-      "verdict": "watch",
-      "price": 48.51,
-      "date": "2026-11-23"
-    },
-    {
-      "name": "Rio 2022 Dust II Souvenir Package",
-      "verdict": "buy",
-      "price": 2.53,
-      "date": "2026-11-23"
-    },
-    {
-      "name": "Shadow Case",
-      "verdict": "avoid",
-      "price": 1.17,
-      "date": "2026-11-23"
-    },
-    {
-      "name": "Austin 2025 Dust II Souvenir Highlight Package",
-      "verdict": "watch",
-      "price": 2.62,
-      "date": "2026-11-23"
-    },
     {
       "name": "Krakow 2017 Challengers Autograph Capsule",
       "verdict": "watch",
@@ -5287,6 +5261,36 @@
       "verdict": "watch",
       "price": 7.76,
       "date": "2026-12-22"
+    },
+    {
+      "name": "Operation Riptide Case",
+      "verdict": "watch",
+      "price": 5.98,
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Operation Phoenix Weapon Case",
+      "verdict": "watch",
+      "price": 2.6,
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Rio 2022 Dust II Souvenir Package",
+      "verdict": "buy",
+      "price": 2.42,
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Glove Case",
+      "verdict": "watch",
+      "price": 7.45,
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Operation Breakout Weapon Case",
+      "verdict": "watch",
+      "price": 5.97,
+      "date": "2026-12-23"
     }
   ],
   "cs2_quiz_n": 33,
