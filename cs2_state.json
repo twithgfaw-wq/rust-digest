@@ -30,10 +30,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1797435550,
-      1098546
-    ],
-    [
       1797436932,
       1048980
     ],
@@ -1592,6 +1588,10 @@
     [
       1798126711,
       1091380
+    ],
+    [
+      1798128090,
+      1052836
     ]
   ],
   "online_peaks": {
@@ -1675,9 +1675,6 @@
     "2026-12-24": 1255388
   },
   "recent_phrases": [
-    "🔔 Больше CS2 — в {tag}",
-    "📌 Сохрани себе {tag}",
-    "📡 Не пропусти важное: {tag}",
     "🎯 Свежий CS2 каждый день — {tag}",
     "🔥 {tag} — CS2 без воды",
     "⚡️ Всё самое свежее по CS2 — {tag}",
@@ -2174,7 +2171,10 @@
     "⚡️ Всё самое свежее по CS2 — {tag}",
     "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
     "📡 Не пропусти важное: {tag}",
-    "📢 Подписывайся: {tag}"
+    "📢 Подписывайся: {tag}",
+    "📌 Сохрани себе {tag}",
+    "💣 Твой канал про CS2 — {tag}",
+    "👀 Следи за CS2 вместе с {tag}"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3870,15 +3870,8 @@
     "3862218897"
   ],
   "price_day": "2026-12-24",
-  "invest_day": "2026-12-23",
+  "invest_day": "2026-12-24",
   "invest_days": {
-    "2026-12-17": [
-      "Rio 2022 Dust II Souvenir Package",
-      "Glove Case",
-      "Operation Bravo Case",
-      "Operation Vanguard Weapon Case",
-      "Operation Phoenix Weapon Case"
-    ],
     "2026-12-18": [
       "Stockholm 2021 Contenders Sticker Capsule",
       "Operation Wildfire Case",
@@ -3920,6 +3913,13 @@
       "Rio 2022 Dust II Souvenir Package",
       "Glove Case",
       "Operation Breakout Weapon Case"
+    ],
+    "2026-12-24": [
+      "Shadow Case",
+      "Operation Wildfire Case",
+      "Stockholm 2021 Contenders Sticker Capsule",
+      "eSports 2013 Winter Case",
+      "CS:GO Weapon Case"
     ]
   },
   "sod_seen": [
@@ -4402,36 +4402,6 @@
   "online_daily": "2026-12-23",
   "hltv_digest_day": "2026-11-06",
   "invest_log": [
-    {
-      "name": "Krakow 2017 Challengers Autograph Capsule",
-      "verdict": "watch",
-      "price": 18.41,
-      "date": "2026-11-24"
-    },
-    {
-      "name": "eSports 2013 Winter Case",
-      "verdict": "avoid",
-      "price": 9.54,
-      "date": "2026-11-24"
-    },
-    {
-      "name": "Huntsman Weapon Case",
-      "verdict": "watch",
-      "price": 6.25,
-      "date": "2026-11-24"
-    },
-    {
-      "name": "Stockholm 2021 Contenders Sticker Capsule",
-      "verdict": "watch",
-      "price": 1.07,
-      "date": "2026-11-24"
-    },
-    {
-      "name": "Shanghai 2024 Dust II Souvenir Package",
-      "verdict": "buy",
-      "price": 2.81,
-      "date": "2026-11-24"
-    },
     {
       "name": "Winter Offensive Weapon Case",
       "verdict": "watch",
@@ -5301,6 +5271,36 @@
       "verdict": "watch",
       "price": 5.97,
       "date": "2026-12-23"
+    },
+    {
+      "name": "Shadow Case",
+      "verdict": "watch",
+      "price": 1.17,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Operation Wildfire Case",
+      "verdict": "watch",
+      "price": 2.07,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Stockholm 2021 Contenders Sticker Capsule",
+      "verdict": "watch",
+      "price": 1.1,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "eSports 2013 Winter Case",
+      "verdict": "watch",
+      "price": 8.91,
+      "date": "2026-12-24"
+    },
+    {
+      "name": "CS:GO Weapon Case",
+      "verdict": "watch",
+      "price": 81.56,
+      "date": "2026-12-24"
     }
   ],
   "cs2_quiz_n": 33,
