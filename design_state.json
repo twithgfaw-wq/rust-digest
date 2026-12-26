@@ -1899,7 +1899,7 @@
     }
   ],
   "queue": [],
-  "font_day": "2026-12-25",
+  "font_day": "2026-12-26",
   "fonts_posted": [
     "Nunito Sans",
     "Caveat",
@@ -1977,7 +1977,8 @@
     "IBM Plex Sans",
     "Tiny5",
     "Pally",
-    "Alegreya Sans"
+    "Alegreya Sans",
+    "Arsenal"
   ],
   "quiz_day": "2026-12-25",
   "quiz_fonts": [
