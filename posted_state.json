@@ -589,20 +589,6 @@
   },
   "update_offset": 429339926,
   "rounds": {
-    "57": {
-      "pids": [
-        "ws_3851538190",
-        "ws_3851503493",
-        "ws_3851403770",
-        "ws_3851362036",
-        "ws_3851352172"
-      ],
-      "week": "2026-49",
-      "ts": 1796540532,
-      "msg_id": 1197,
-      "caption": "<b>🎰 КОНКУРС — пять скинов, одна ставка. Твой выбор?</b>\nПять работ, пять авторов, один фаворит\n\n1️⃣ <b>Crunchy Garage Door | Glow</b> — Scropin💡\n2️⃣ <b>Santa | Bear Skin Rug (Glow)</b> — Kosem\n3️⃣ <b>Gingerbread Roadsign Gloves (Transparency)</b> — 3DGY\n4️⃣ <b>Hammer | Christmas fireplace</b> — LuckyShooter 🍀\n5️⃣ <b>Santa Slays Garage Door</b> — StabbyMcStabface\n\nНомер → «Подтвердить» 👇 Кто угадает — попадёт в рейтинг недели 🏆\n\n📌 Сохрани себе @rust_news_Pro\n#rust #раст #скины #конкурс",
-      "last_caption": "<b>🎰 КОНКУРС — пять скинов, одна ставка. Твой выбор?</b>\nПять работ, пять авторов, один фаворит\n\n1️⃣ <b>Crunchy Garage Door | Glow</b> — Scropin💡\n2️⃣ <b>Santa | Bear Skin Rug (Glow)</b> — Kosem\n3️⃣ <b>Gingerbread Roadsign Gloves (Transparency)</b> — 3DGY\n4️⃣ <b>Hammer | Christmas fireplace</b> — LuckyShooter 🍀\n5️⃣ <b>Santa Slays Garage Door</b> — StabbyMcStabface\n\nНомер → «Подтвердить» 👇 Кто угадает — попадёт в рейтинг недели 🏆\n\n📌 Сохрани себе @rust_news_Pro\n#rust #раст #скины #конкурс\n\n📊 Голоса (0): 1️⃣ 0   2️⃣ 0   3️⃣ 0   4️⃣ 0   5️⃣ 0"
-    },
     "58": {
       "pids": [
         "ws_3851926158",
@@ -2758,10 +2744,6 @@
   ],
   "online_log": [
     [
-      1797665914,
-      72855
-    ],
-    [
       1797667311,
       75960
     ],
@@ -4300,6 +4282,10 @@
     [
       1798354897,
       69658
+    ],
+    [
+      1798357117,
+      72367
     ]
   ],
   "online_peaks": {
