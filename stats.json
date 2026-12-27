@@ -1,6 +1,6 @@
 {
  "rust_news_Pro": {
-  "updated": "2026-12-26T00:36:39.757669+00:00",
+  "updated": "2026-12-27T00:07:24.358863+00:00",
   "posts": [
    {
     "id": 1,
@@ -10106,7 +10106,7 @@
    {
     "id": 1325,
     "date": "2026-12-17T18:56:51+00:00",
-    "views": 33,
+    "views": 34,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -10799,7 +10799,7 @@
    {
     "id": 1419,
     "date": "2026-12-25T12:38:40+00:00",
-    "views": 6,
+    "views": 7,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10810,7 +10810,7 @@
    {
     "id": 1420,
     "date": "2026-12-25T15:01:44+00:00",
-    "views": 5,
+    "views": 7,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10821,18 +10821,95 @@
    {
     "id": 1421,
     "date": "2026-12-25T18:01:44+00:00",
-    "views": 5,
+    "views": 8,
     "reactions": {},
     "react_total": 0,
     "media": "text",
     "voters": null,
     "rubric": "👥 Онлайн",
     "head": "📈 Сводка онлайна Rust за сегодня"
+   },
+   {
+    "id": 1422,
+    "date": "2026-12-26T08:01:45+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "🔥 Не пропустите: новое видео Hedge"
+   },
+   {
+    "id": 1423,
+    "date": "2026-12-26T08:03:10+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА RUST: 35 — ХОЛОДНО"
+   },
+   {
+    "id": 1424,
+    "date": "2026-12-26T11:01:58+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "🔥 Скины, которые взлетели в цене"
+   },
+   {
+    "id": 1425,
+    "date": "2026-12-26T11:38:38+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "✨ ЛУЧШЕЕ ИЗ ВОРКШОПА — просто посмотрите на это"
+   },
+   {
+    "id": 1426,
+    "date": "2026-12-26T12:38:34+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "👀 У Hedge вышло новое видео — смотрим"
+   },
+   {
+    "id": 1427,
+    "date": "2026-12-26T16:03:31+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "без рубрики",
+    "head": ""
+   },
+   {
+    "id": 1428,
+    "date": "2026-12-26T18:01:42+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "🌍 Rust не спит — онлайн на этот вечер"
    }
   ]
  },
  "cs2_me": {
-  "updated": "2026-12-26T00:37:52.690799+00:00",
+  "updated": "2026-12-27T00:08:37.677934+00:00",
   "posts": [
    {
     "id": 1,
@@ -20151,7 +20228,7 @@
    {
     "id": 1811,
     "date": "2026-12-24T18:38:38+00:00",
-    "views": 3,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -20162,7 +20239,7 @@
    {
     "id": 1815,
     "date": "2026-12-25T08:04:42+00:00",
-    "views": 3,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -20250,6 +20327,94 @@
    {
     "id": 1834,
     "date": "2026-12-25T18:01:38+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1838,
+    "date": "2026-12-26T08:04:37+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА CS2: 96 — ЖАРА"
+   },
+   {
+    "id": 1839,
+    "date": "2026-12-26T09:38:32+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Скин дня",
+    "head": "✨ СКИН ДНЯ"
+   },
+   {
+    "id": 1840,
+    "date": "2026-12-26T14:01:33+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "💹 МАРКЕТ CS2 · ЗА НЕДЕЛЮ"
+   },
+   {
+    "id": 1841,
+    "date": "2026-12-26T14:38:28+00:00",
+    "views": 2,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "🚀 РЕКОРД ОНЛАЙНА CS2 ЗА МЕСЯЦ!"
+   },
+   {
+    "id": 1842,
+    "date": "2026-12-26T15:01:45+00:00",
+    "views": 2,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1846,
+    "date": "2026-12-26T16:02:26+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "💼 Инвест",
+    "head": "💼 ИНВЕСТИЦИИ CS2 · ТОП-5 ДНЯ"
+   },
+   {
+    "id": 1852,
+    "date": "2026-12-26T18:01:28+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "👥 Сколько людей сейчас в CS2"
+   },
+   {
+    "id": 1853,
+    "date": "2026-12-26T18:01:42+00:00",
     "views": 3,
     "reactions": {},
     "react_total": 0,
