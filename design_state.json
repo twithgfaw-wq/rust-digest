@@ -1899,7 +1899,7 @@
     }
   ],
   "queue": [],
-  "font_day": "2026-12-27",
+  "font_day": "2026-12-28",
   "fonts_posted": [
     "Nunito Sans",
     "Caveat",
@@ -1979,7 +1979,8 @@
     "Pally",
     "Alegreya Sans",
     "Arsenal",
-    "Pilcrow Rounded"
+    "Pilcrow Rounded",
+    "Libre Franklin"
   ],
   "quiz_day": "2026-12-27",
   "quiz_fonts": [
