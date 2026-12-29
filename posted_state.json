@@ -2708,10 +2708,6 @@
   ],
   "online_log": [
     [
-      1797872508,
-      118556
-    ],
-    [
       1797874719,
       120553
     ],
@@ -4242,6 +4238,10 @@
     [
       1798562377,
       120940
+    ],
+    [
+      1798563726,
+      122335
     ]
   ],
   "online_peaks": {
@@ -4329,7 +4329,7 @@
     "2026-12-26": 135745,
     "2026-12-27": 130478,
     "2026-12-28": 133687,
-    "2026-12-29": 120940
+    "2026-12-29": 122335
   },
   "x_last_id": "2125605504168665446",
   "market_snaps": {
@@ -4926,7 +4926,7 @@
     "Blood Moon Sheet Metal Door",
     "Apotheosis of War Wood Gloves"
   ],
-  "rduel_week": "2026-52",
+  "rduel_week": "2026-53",
   "rust_index": {
     "2026-11-30": 18,
     "2026-12-01": 20,
@@ -5051,22 +5051,5 @@
   "last_lb_week": "2026-52",
   "wipe_eve": "2026-12-02",
   "wipe_day": "2026-12-03",
-  "online_record_ts": 1794070932,
-  "rduel": {
-    "date": "22.12",
-    "ts": 1797958998,
-    "poll_id": 1397,
-    "items": [
-      {
-        "name": "Blood Moon Sheet Metal Door",
-        "price": 126,
-        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/71323_small.png?3745905113"
-      },
-      {
-        "name": "Apotheosis of War Wood Gloves",
-        "price": 142,
-        "icon": "https://files.facepunch.com/rust/icons/inventory/rust/71009_small.png?3001662664"
-      }
-    ]
-  }
+  "online_record_ts": 1794070932
 }
