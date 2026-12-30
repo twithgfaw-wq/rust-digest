@@ -30,14 +30,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1797953907,
-      1099316
-    ],
-    [
-      1797955291,
-      1063953
-    ],
-    [
       1797957506,
       1038168
     ],
@@ -1528,6 +1520,10 @@
     [
       1798644851,
       1204561
+    ],
+    [
+      1798646500,
+      1189937
     ]
   ],
   "online_peaks": {
@@ -1617,9 +1613,6 @@
     "2026-12-30": 1310120
   },
   "recent_phrases": [
-    "⚡️ Всё самое свежее по CS2 — {tag}",
-    "🔔 Больше CS2 — в {tag}",
-    "👀 Следи за CS2 вместе с {tag}",
     "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
     "👉 Подписывайся на {tag}",
     "🔥 {tag} — CS2 без воды",
@@ -2116,7 +2109,10 @@
     "📢 Подписывайся: {tag}",
     "👀 Следи за CS2 вместе с {tag}",
     "🔔 Больше CS2 — в {tag}",
-    "💣 Твой канал про CS2 — {tag}"
+    "💣 Твой канал про CS2 — {tag}",
+    "👉 Подписывайся на {tag}",
+    "🎯 Свежий CS2 каждый день — {tag}",
+    "📡 Не пропусти важное: {tag}"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3828,15 +3824,8 @@
     "3860428739"
   ],
   "price_day": "2026-12-30",
-  "invest_day": "2026-12-29",
+  "invest_day": "2026-12-30",
   "invest_days": {
-    "2026-12-23": [
-      "Operation Riptide Case",
-      "Operation Phoenix Weapon Case",
-      "Rio 2022 Dust II Souvenir Package",
-      "Glove Case",
-      "Operation Breakout Weapon Case"
-    ],
     "2026-12-24": [
       "Shadow Case",
       "Operation Wildfire Case",
@@ -3878,6 +3867,13 @@
       "Falchion Case",
       "Operation Phoenix Weapon Case",
       "Operation Breakout Weapon Case"
+    ],
+    "2026-12-30": [
+      "Shadow Case",
+      "Operation Wildfire Case",
+      "Spectrum 2 Case",
+      "eSports 2013 Winter Case",
+      "Revolver Case"
     ]
   },
   "sod_seen": [
@@ -4368,36 +4364,6 @@
   "online_daily": "2026-12-29",
   "hltv_digest_day": "2026-11-06",
   "invest_log": [
-    {
-      "name": "Krakow 2017 Challengers Autograph Capsule",
-      "verdict": "watch",
-      "price": 19.08,
-      "date": "2026-11-30"
-    },
-    {
-      "name": "Stockholm 2021 Contenders Sticker Capsule",
-      "verdict": "watch",
-      "price": 1.03,
-      "date": "2026-11-30"
-    },
-    {
-      "name": "eSports 2013 Winter Case",
-      "verdict": "avoid",
-      "price": 8.48,
-      "date": "2026-11-30"
-    },
-    {
-      "name": "Huntsman Weapon Case",
-      "verdict": "watch",
-      "price": 6.04,
-      "date": "2026-11-30"
-    },
-    {
-      "name": "Stockholm 2021 Dust II Souvenir Package",
-      "verdict": "watch",
-      "price": 2.86,
-      "date": "2026-11-30"
-    },
     {
       "name": "Krakow 2017 Legends Autograph Capsule",
       "verdict": "watch",
@@ -5267,6 +5233,36 @@
       "verdict": "buy",
       "price": 6.56,
       "date": "2026-12-29"
+    },
+    {
+      "name": "Shadow Case",
+      "verdict": "buy",
+      "price": 1.35,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Operation Wildfire Case",
+      "verdict": "buy",
+      "price": 2.39,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Spectrum 2 Case",
+      "verdict": "watch",
+      "price": 2.31,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "eSports 2013 Winter Case",
+      "verdict": "buy",
+      "price": 9.9,
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Revolver Case",
+      "verdict": "watch",
+      "price": 2.03,
+      "date": "2026-12-30"
     }
   ],
   "cs2_quiz_n": 36,
