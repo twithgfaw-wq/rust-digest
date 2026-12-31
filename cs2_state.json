@@ -30,10 +30,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1798016505,
-      707494
-    ],
-    [
       1798018712,
       735673
     ],
@@ -1520,6 +1516,10 @@
     [
       1798706335,
       652498
+    ],
+    [
+      1798707727,
+      686325
     ]
   ],
   "online_peaks": {
@@ -1610,9 +1610,6 @@
     "2026-12-31": 750763
   },
   "recent_phrases": [
-    "🔥 {tag} — CS2 без воды",
-    "👀 Следи за CS2 вместе с {tag}",
-    "📌 Сохрани себе {tag}",
     "👉 Подписывайся на {tag}",
     "🎯 Свежий CS2 каждый день — {tag}",
     "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
@@ -2109,7 +2106,10 @@
     "⚡️ Всё самое свежее по CS2 — {tag}",
     "🎯 Свежий CS2 каждый день — {tag}",
     "💣 Твой канал про CS2 — {tag}",
-    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro"
+    "🪓 Играешь и в Rust? Новости и скины — в @rust_news_Pro",
+    "📡 Не пропусти важное: {tag}",
+    "📌 Сохрани себе {tag}",
+    "👉 Подписывайся на {tag}"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3958,9 +3958,10 @@
     "AWP | The End",
     "Desert Eagle | Code Red",
     "M4A1-S | Glitched Paint",
-    "★ Specialist Gloves | Cloud Chaser"
+    "★ Specialist Gloves | Cloud Chaser",
+    "M4A4 | Neo-Noir"
   ],
-  "sod_day": "2026-12-30",
+  "sod_day": "2026-12-31",
   "ev_seen": [
     "Dreams & Nightmares Case",
     "Danger Zone Case",
