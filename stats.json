@@ -1,6 +1,6 @@
 {
  "rust_news_Pro": {
-  "updated": "2026-12-30T01:39:28.182475+00:00",
+  "updated": "2026-12-31T01:20:49.680275+00:00",
   "posts": [
    {
     "id": 1,
@@ -6945,7 +6945,7 @@
    {
     "id": 905,
     "date": "2026-11-17T14:02:01+00:00",
-    "views": 10,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -6956,7 +6956,7 @@
    {
     "id": 908,
     "date": "2026-11-17T15:02:02+00:00",
-    "views": 14,
+    "views": 15,
     "reactions": {},
     "react_total": 0,
     "media": "video",
@@ -7275,7 +7275,7 @@
    {
     "id": 960,
     "date": "2026-11-20T08:02:30+00:00",
-    "views": 30,
+    "views": 31,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9145,7 +9145,7 @@
    {
     "id": 1216,
     "date": "2026-12-07T09:02:21+00:00",
-    "views": 27,
+    "views": 28,
     "reactions": {
      "👌": 1
     },
@@ -9158,7 +9158,7 @@
    {
     "id": 1220,
     "date": "2026-12-07T11:02:23+00:00",
-    "views": 17,
+    "views": 18,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9169,7 +9169,7 @@
    {
     "id": 1221,
     "date": "2026-12-07T11:39:22+00:00",
-    "views": 14,
+    "views": 15,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9180,7 +9180,7 @@
    {
     "id": 1222,
     "date": "2026-12-07T12:39:21+00:00",
-    "views": 14,
+    "views": 15,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9191,7 +9191,7 @@
    {
     "id": 1223,
     "date": "2026-12-07T14:02:23+00:00",
-    "views": 16,
+    "views": 17,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9202,7 +9202,7 @@
    {
     "id": 1226,
     "date": "2026-12-07T15:02:22+00:00",
-    "views": 15,
+    "views": 16,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9213,7 +9213,7 @@
    {
     "id": 1227,
     "date": "2026-12-07T16:03:17+00:00",
-    "views": 15,
+    "views": 16,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -9224,7 +9224,7 @@
    {
     "id": 1228,
     "date": "2026-12-07T18:02:27+00:00",
-    "views": 16,
+    "views": 17,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -9235,7 +9235,7 @@
    {
     "id": 1229,
     "date": "2026-12-07T19:02:24+00:00",
-    "views": 14,
+    "views": 15,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9246,7 +9246,7 @@
    {
     "id": 1232,
     "date": "2026-12-08T07:01:55+00:00",
-    "views": 12,
+    "views": 13,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9257,7 +9257,7 @@
    {
     "id": 1233,
     "date": "2026-12-08T07:02:12+00:00",
-    "views": 12,
+    "views": 13,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9268,7 +9268,7 @@
    {
     "id": 1234,
     "date": "2026-12-08T08:02:18+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9279,7 +9279,7 @@
    {
     "id": 1235,
     "date": "2026-12-08T09:02:01+00:00",
-    "views": 10,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9290,7 +9290,7 @@
    {
     "id": 1238,
     "date": "2026-12-08T11:02:10+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9301,7 +9301,7 @@
    {
     "id": 1239,
     "date": "2026-12-08T11:38:56+00:00",
-    "views": 13,
+    "views": 14,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9312,7 +9312,7 @@
    {
     "id": 1240,
     "date": "2026-12-08T12:39:04+00:00",
-    "views": 14,
+    "views": 15,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9323,7 +9323,7 @@
    {
     "id": 1241,
     "date": "2026-12-08T14:02:02+00:00",
-    "views": 13,
+    "views": 14,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -9334,7 +9334,7 @@
    {
     "id": 1244,
     "date": "2026-12-08T17:02:37+00:00",
-    "views": 13,
+    "views": 14,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -10271,7 +10271,7 @@
    {
     "id": 1342,
     "date": "2026-12-20T08:02:39+00:00",
-    "views": 9,
+    "views": 10,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11063,7 +11063,7 @@
    {
     "id": 1455,
     "date": "2026-12-28T12:39:34+00:00",
-    "views": 8,
+    "views": 9,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11074,7 +11074,7 @@
    {
     "id": 1456,
     "date": "2026-12-28T12:39:51+00:00",
-    "views": 9,
+    "views": 10,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11085,7 +11085,7 @@
    {
     "id": 1457,
     "date": "2026-12-28T14:02:40+00:00",
-    "views": 9,
+    "views": 10,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11096,7 +11096,7 @@
    {
     "id": 1462,
     "date": "2026-12-28T15:02:36+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11107,7 +11107,7 @@
    {
     "id": 1463,
     "date": "2026-12-28T16:05:27+00:00",
-    "views": 9,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -11118,7 +11118,7 @@
    {
     "id": 1464,
     "date": "2026-12-28T18:02:34+00:00",
-    "views": 9,
+    "views": 11,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -11129,7 +11129,7 @@
    {
     "id": 1465,
     "date": "2026-12-28T20:02:36+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11140,7 +11140,7 @@
    {
     "id": 1469,
     "date": "2026-12-29T07:02:37+00:00",
-    "views": 8,
+    "views": 9,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11151,7 +11151,7 @@
    {
     "id": 1470,
     "date": "2026-12-29T07:39:27+00:00",
-    "views": 5,
+    "views": 6,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11162,7 +11162,7 @@
    {
     "id": 1471,
     "date": "2026-12-29T08:40:44+00:00",
-    "views": 6,
+    "views": 7,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11173,7 +11173,7 @@
    {
     "id": 1472,
     "date": "2026-12-29T09:02:33+00:00",
-    "views": 5,
+    "views": 8,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11184,7 +11184,7 @@
    {
     "id": 1476,
     "date": "2026-12-29T11:02:42+00:00",
-    "views": 6,
+    "views": 7,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -11195,7 +11195,7 @@
    {
     "id": 1477,
     "date": "2026-12-29T12:11:56+00:00",
-    "views": 6,
+    "views": 7,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11206,7 +11206,7 @@
    {
     "id": 1478,
     "date": "2026-12-29T14:39:52+00:00",
-    "views": 3,
+    "views": 5,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11217,7 +11217,7 @@
    {
     "id": 1481,
     "date": "2026-12-29T15:02:31+00:00",
-    "views": 4,
+    "views": 7,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11228,7 +11228,7 @@
    {
     "id": 1482,
     "date": "2026-12-29T17:02:26+00:00",
-    "views": 5,
+    "views": 9,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11239,18 +11239,95 @@
    {
     "id": 1483,
     "date": "2026-12-29T18:01:56+00:00",
-    "views": 5,
+    "views": 9,
     "reactions": {},
     "react_total": 0,
     "media": "text",
     "voters": null,
     "rubric": "👥 Онлайн",
     "head": "👥 Сколько людей сейчас на островах Rust"
+   },
+   {
+    "id": 1484,
+    "date": "2026-12-30T08:02:15+00:00",
+    "views": 9,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА RUST: 61 — ТЕПЛО"
+   },
+   {
+    "id": 1485,
+    "date": "2026-12-30T09:02:07+00:00",
+    "views": 7,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🤩 ЛУЧШЕЕ ИЗ ВОРКШОПА: тройка новинок"
+   },
+   {
+    "id": 1488,
+    "date": "2026-12-30T11:02:03+00:00",
+    "views": 10,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "📈 РЫНОК СКИНОВ RUST: кто дорожает, кто дешевеет"
+   },
+   {
+    "id": 1489,
+    "date": "2026-12-30T12:01:46+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "🍿 Запасайтесь попкорном: свежий ролик от Hedge"
+   },
+   {
+    "id": 1490,
+    "date": "2026-12-30T16:02:50+00:00",
+    "views": 7,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "без рубрики",
+    "head": ""
+   },
+   {
+    "id": 1491,
+    "date": "2026-12-30T16:38:53+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "📺 Свежее видео от Hedge уже на YouTube"
+   },
+   {
+    "id": 1492,
+    "date": "2026-12-30T18:01:56+00:00",
+    "views": 7,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "⚡️ Rust сегодня: сколько игроков в сети"
    }
   ]
  },
  "cs2_me": {
-  "updated": "2026-12-30T01:40:43.892689+00:00",
+  "updated": "2026-12-31T01:22:03.523184+00:00",
   "posts": [
    {
     "id": 1,
@@ -20613,7 +20690,7 @@
    {
     "id": 1821,
     "date": "2026-12-25T14:01:36+00:00",
-    "views": 4,
+    "views": 5,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -20989,7 +21066,7 @@
    {
     "id": 1905,
     "date": "2026-12-29T14:02:38+00:00",
-    "views": 3,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -21022,7 +21099,7 @@
    {
     "id": 1911,
     "date": "2026-12-29T16:03:16+00:00",
-    "views": 3,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -21044,7 +21121,7 @@
    {
     "id": 1918,
     "date": "2026-12-29T18:01:38+00:00",
-    "views": 3,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -21055,7 +21132,106 @@
    {
     "id": 1919,
     "date": "2026-12-29T18:01:49+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1923,
+    "date": "2026-12-30T08:04:54+00:00",
     "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА CS2: 99 — ЖАРА"
+   },
+   {
+    "id": 1924,
+    "date": "2026-12-30T09:02:07+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Скин дня",
+    "head": "✨ СКИН ДНЯ"
+   },
+   {
+    "id": 1925,
+    "date": "2026-12-30T10:01:48+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1929,
+    "date": "2026-12-30T14:01:40+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "💹 МАРКЕТ CS2 · ЗА НЕДЕЛЮ"
+   },
+   {
+    "id": 1930,
+    "date": "2026-12-30T14:01:52+00:00",
+    "views": 3,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1934,
+    "date": "2026-12-30T16:02:55+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "💼 Инвест",
+    "head": "💼 ИНВЕСТИЦИИ CS2 · ТОП-5 ДНЯ"
+   },
+   {
+    "id": 1940,
+    "date": "2026-12-30T17:01:43+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#кейсы",
+    "head": "🎰 ОТКРЫВАТЬ ИЛИ НЕТ?"
+   },
+   {
+    "id": 1941,
+    "date": "2026-12-30T18:01:50+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "📈 Сводка онлайна CS2 за сегодня"
+   },
+   {
+    "id": 1942,
+    "date": "2026-12-30T18:02:08+00:00",
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
