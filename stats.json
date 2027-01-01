@@ -1,6 +1,6 @@
 {
  "rust_news_Pro": {
-  "updated": "2026-12-31T01:20:49.680275+00:00",
+  "updated": "2027-01-01T01:41:22.137921+00:00",
   "posts": [
    {
     "id": 1,
@@ -10634,7 +10634,7 @@
    {
     "id": 1404,
     "date": "2026-12-23T11:02:03+00:00",
-    "views": 11,
+    "views": 12,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -11294,7 +11294,7 @@
    {
     "id": 1490,
     "date": "2026-12-30T16:02:50+00:00",
-    "views": 7,
+    "views": 9,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -11305,7 +11305,7 @@
    {
     "id": 1491,
     "date": "2026-12-30T16:38:53+00:00",
-    "views": 8,
+    "views": 10,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -11316,18 +11316,106 @@
    {
     "id": 1492,
     "date": "2026-12-30T18:01:56+00:00",
-    "views": 7,
+    "views": 9,
     "reactions": {},
     "react_total": 0,
     "media": "text",
     "voters": null,
     "rubric": "👥 Онлайн",
     "head": "⚡️ Rust сегодня: сколько игроков в сети"
+   },
+   {
+    "id": 1493,
+    "date": "2026-12-31T08:02:07+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "🎬 Время для просмотра: новинка от Hedge"
+   },
+   {
+    "id": 1494,
+    "date": "2026-12-31T08:02:41+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА RUST: 61 — ТЕПЛО"
+   },
+   {
+    "id": 1495,
+    "date": "2026-12-31T11:02:17+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "🎢 Качели маркета Rust: итоги"
+   },
+   {
+    "id": 1496,
+    "date": "2026-12-31T12:02:37+00:00",
+    "views": 6,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎬 Видео",
+    "head": "📺 Hedge снова в деле"
+   },
+   {
+    "id": 1497,
+    "date": "2026-12-31T15:02:04+00:00",
+    "views": 7,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "👑 Кто правит воркшопом на этой неделе"
+   },
+   {
+    "id": 1498,
+    "date": "2026-12-31T16:39:10+00:00",
+    "views": 8,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "🛒 Магазин",
+    "head": "🛍 Обновление магазина: эти работы теперь в игре"
+   },
+   {
+    "id": 1499,
+    "date": "2026-12-31T16:46:03+00:00",
+    "views": 10,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🛒 Магазин",
+    "head": "🔥 Новые скины уже в продаже"
+   },
+   {
+    "id": 1500,
+    "date": "2026-12-31T18:02:09+00:00",
+    "views": 7,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "🏝 Сколько выживших сейчас на серверах"
    }
   ]
  },
  "cs2_me": {
-  "updated": "2026-12-31T01:22:03.523184+00:00",
+  "updated": "2027-01-01T01:42:54.329689+00:00",
   "posts": [
    {
     "id": 1,
@@ -21176,7 +21264,7 @@
    {
     "id": 1929,
     "date": "2026-12-30T14:01:40+00:00",
-    "views": 3,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -21187,7 +21275,7 @@
    {
     "id": 1930,
     "date": "2026-12-30T14:01:52+00:00",
-    "views": 3,
+    "views": 4,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -21198,7 +21286,7 @@
    {
     "id": 1934,
     "date": "2026-12-30T16:02:55+00:00",
-    "views": 4,
+    "views": 5,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -21209,7 +21297,7 @@
    {
     "id": 1940,
     "date": "2026-12-30T17:01:43+00:00",
-    "views": 5,
+    "views": 6,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
@@ -21220,7 +21308,7 @@
    {
     "id": 1941,
     "date": "2026-12-30T18:01:50+00:00",
-    "views": 4,
+    "views": 5,
     "reactions": {},
     "react_total": 0,
     "media": "text",
@@ -21231,7 +21319,106 @@
    {
     "id": 1942,
     "date": "2026-12-30T18:02:08+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1946,
+    "date": "2026-12-31T08:05:12+00:00",
     "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "#индекс",
+    "head": "📈 ИНДЕКС РЫНКА CS2: 99 — ЖАРА"
+   },
+   {
+    "id": 1947,
+    "date": "2026-12-31T09:02:11+00:00",
+    "views": 4,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Скин дня",
+    "head": "✨ СКИН ДНЯ"
+   },
+   {
+    "id": 1948,
+    "date": "2026-12-31T10:02:09+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1952,
+    "date": "2026-12-31T14:01:58+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "📊 Маркет",
+    "head": "💹 МАРКЕТ CS2 · ЗА НЕДЕЛЮ"
+   },
+   {
+    "id": 1953,
+    "date": "2026-12-31T14:02:05+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🎨 Мастерская",
+    "head": "🎨 МАСТЕРСКАЯ CS2"
+   },
+   {
+    "id": 1957,
+    "date": "2026-12-31T16:02:47+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "💼 Инвест",
+    "head": "💼 ИНВЕСТИЦИИ CS2 · ТОП-5 ДНЯ"
+   },
+   {
+    "id": 1963,
+    "date": "2026-12-31T17:01:56+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "photo",
+    "voters": null,
+    "rubric": "🗳 Угадай цену",
+    "head": "🗳 УГАДАЙ ЦЕНУ · ИТОГ"
+   },
+   {
+    "id": 1964,
+    "date": "2026-12-31T18:01:55+00:00",
+    "views": 5,
+    "reactions": {},
+    "react_total": 0,
+    "media": "text",
+    "voters": null,
+    "rubric": "👥 Онлайн",
+    "head": "👥 Сколько людей сейчас в CS2"
+   },
+   {
+    "id": 1965,
+    "date": "2026-12-31T18:02:04+00:00",
+    "views": 5,
     "reactions": {},
     "react_total": 0,
     "media": "photo",
