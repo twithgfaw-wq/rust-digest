@@ -1899,7 +1899,7 @@
     }
   ],
   "queue": [],
-  "font_day": "2026-12-31",
+  "font_day": "2027-01-01",
   "fonts_posted": [
     "Nunito Sans",
     "Caveat",
@@ -1983,7 +1983,8 @@
     "Libre Franklin",
     "Kablammo",
     "Satoshi",
-    "Russo One"
+    "Russo One",
+    "Comic Relief"
   ],
   "quiz_day": "2026-12-31",
   "quiz_fonts": [
