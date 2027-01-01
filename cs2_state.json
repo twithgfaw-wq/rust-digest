@@ -30,10 +30,6 @@
   "x_last_id": "2122837761174761567",
   "online_log": [
     [
-      1798128090,
-      1052836
-    ],
-    [
       1798129674,
       1033027
     ],
@@ -1516,6 +1512,10 @@
     [
       1798817915,
       1216375
+    ],
+    [
+      1798819293,
+      1201980
     ]
   ],
   "online_peaks": {
@@ -1607,9 +1607,6 @@
     "2027-01-01": 1241962
   },
   "recent_phrases": [
-    "⚡️ Всё самое свежее по CS2 — {tag}",
-    "👀 Следи за CS2 вместе с {tag}",
-    "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot",
     "🔔 Больше CS2 — в {tag}",
     "📡 Не пропусти важное: {tag}",
     "🔥 {tag} — CS2 без воды",
@@ -2106,7 +2103,10 @@
     "📡 Не пропусти важное: {tag}",
     "🎯 Свежий CS2 каждый день — {tag}",
     "🔔 Больше CS2 — в {tag}",
-    "👉 Подписывайся на {tag}"
+    "👉 Подписывайся на {tag}",
+    "📌 Сохрани себе {tag}",
+    "💣 Твой канал про CS2 — {tag}",
+    "🔔 Скажем, когда скин подешевеет: пиши боту @rust_news_uplord_bot"
   ],
   "news_recent": [],
   "comm_ids": {
@@ -3824,15 +3824,8 @@
     "3867656231"
   ],
   "price_day": "2027-01-01",
-  "invest_day": "2026-12-31",
+  "invest_day": "2027-01-01",
   "invest_days": {
-    "2026-12-25": [
-      "Operation Broken Fang Case",
-      "eSports 2014 Summer Case",
-      "Horizon Case",
-      "Spectrum Case",
-      "Operation Vanguard Weapon Case"
-    ],
     "2026-12-26": [
       "Operation Riptide Case",
       "Glove Case",
@@ -3874,6 +3867,13 @@
       "Operation Vanguard Weapon Case",
       "Spectrum Case",
       "Horizon Case"
+    ],
+    "2027-01-01": [
+      "Falchion Case",
+      "Glove Case",
+      "Operation Phoenix Weapon Case",
+      "Operation Riptide Case",
+      "CS:GO Weapon Case"
     ]
   },
   "sod_seen": [
@@ -4367,36 +4367,6 @@
   "online_daily": "2026-12-31",
   "hltv_digest_day": "2026-11-06",
   "invest_log": [
-    {
-      "name": "Stockholm 2021 Challengers Sticker Capsule",
-      "verdict": "watch",
-      "price": 1.31,
-      "date": "2026-12-02"
-    },
-    {
-      "name": "Operation Bravo Case",
-      "verdict": "watch",
-      "price": 43.7,
-      "date": "2026-12-02"
-    },
-    {
-      "name": "Rio 2022 Dust II Souvenir Package",
-      "verdict": "watch",
-      "price": 2.36,
-      "date": "2026-12-02"
-    },
-    {
-      "name": "Anubis Collection Package",
-      "verdict": "watch",
-      "price": 1.33,
-      "date": "2026-12-02"
-    },
-    {
-      "name": "Paris 2023 Ancient Souvenir Package",
-      "verdict": "watch",
-      "price": 2.26,
-      "date": "2026-12-02"
-    },
     {
       "name": "Krakow 2017 Challengers Autograph Capsule",
       "verdict": "watch",
@@ -5266,10 +5236,40 @@
       "verdict": "watch",
       "price": 1.12,
       "date": "2026-12-31"
+    },
+    {
+      "name": "Falchion Case",
+      "verdict": "buy",
+      "price": 1.28,
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Glove Case",
+      "verdict": "buy",
+      "price": 9.57,
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Operation Phoenix Weapon Case",
+      "verdict": "buy",
+      "price": 3.04,
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Operation Riptide Case",
+      "verdict": "watch",
+      "price": 6.42,
+      "date": "2027-01-01"
+    },
+    {
+      "name": "CS:GO Weapon Case",
+      "verdict": "buy",
+      "price": 91.25,
+      "date": "2027-01-01"
     }
   ],
-  "cs2_quiz_n": 36,
-  "cs2_quiz_day": "2026-12-29",
+  "cs2_quiz_n": 37,
+  "cs2_quiz_day": "2027-01-01",
   "cs2_index_steam": {
     "2026-10-23": 11,
     "2026-10-24": 12,
